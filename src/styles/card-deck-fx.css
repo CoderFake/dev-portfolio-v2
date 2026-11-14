@@ -1,0 +1,265 @@
+/* ==========================================================================
+   GPU-COMPOSITED CINEMA CARD ENTRANCE ENGINES + RADIAL BOOM BADGE BURSTS
+   Zero unregistered CSS-variable repaints — 100% GPU transform & opacity!
+   ========================================================================== */
+
+/* 0. Initial Hidden States */
+.fx-card,
+.fx-badge {
+  opacity: 0;
+}
+
+.usta-footer {
+  border-top-color: rgba(255, 255, 255, 0.13);
+}
+
+/* 1. 3D Perspective Stage */
+.card-deck-3d {
+  perspective: 1020px;
+  perspective-origin: 50% 48%;
+  transform-style: preserve-3d;
+  overflow: visible !important;
+}
+
+/* --------------------------------------------------------------------------
+   VARIANT 1: Orthographic Quadrant Iris (.card-blueprint)
+   -------------------------------------------------------------------------- */
+.card-blueprint {
+  position: relative;
+  overflow: hidden;
+  will-change: transform, clip-path, opacity;
+}
+
+/* --------------------------------------------------------------------------
+   VARIANT 2 (Scene 02 About & 3D Decks): 3D Oblique Slam & Pivot (.card-3d-slam)
+   -------------------------------------------------------------------------- */
+.card-3d-slam {
+  position: relative;
+  overflow: visible;
+  transform-style: preserve-3d;
+  transform-origin: 50% 55%;
+  will-change: transform, opacity;
+  box-shadow: 0 20px 42px rgba(0, 0, 0, 0.62);
+}
+
+.card-slam-flash {
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  border: 1.5px solid rgba(255, 212, 142, 0.94);
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.26) 0%,
+    rgba(244, 140, 24, 0.18) 38%,
+    rgba(64, 137, 221, 0.16) 72%,
+    transparent 100%
+  );
+  box-shadow:
+    0 0 28px rgba(244, 140, 24, 0.58),
+    inset 0 0 18px rgba(64, 137, 221, 0.42);
+  will-change: opacity;
+}
+
+/* --------------------------------------------------------------------------
+   VARIANT 3 (Scene 04): Opposing Monolith Guillotine Shutter (.card-monolith)
+   -------------------------------------------------------------------------- */
+.card-monolith {
+  position: relative;
+  will-change: transform, clip-path, opacity;
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.54);
+}
+
+/* --------------------------------------------------------------------------
+   VARIANT 4 (Scene 05): Left-Spine 3D Origami Accordion (.card-origami)
+   -------------------------------------------------------------------------- */
+.card-origami {
+  position: relative;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  transform-origin: 0% 50%;
+  will-change: transform, opacity;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.54);
+}
+
+/* --------------------------------------------------------------------------
+   VARIANT 5 (Scene 06): Horizon Panel Extrude (.card-horizon)
+   -------------------------------------------------------------------------- */
+.card-horizon {
+  position: relative;
+  padding-top: 10px;
+  will-change: transform, clip-path, opacity;
+}
+
+.card-horizon::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    var(--accent-gold) 0%,
+    #ffffff 45%,
+    var(--accent-blue) 85%,
+    transparent 100%
+  );
+  opacity: 0.42;
+  pointer-events: none;
+}
+
+/* 2. 100% GPU-Composited Mini-Firework Boom Badges (.fx-badge + .fx-burst) */
+.fx-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: center center;
+  will-change: transform, opacity;
+  overflow: visible;
+}
+
+.badge-boom-glow {
+  position: absolute;
+  inset: -2px;
+  border-radius: 999px;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0;
+  border: 1.5px solid rgba(255, 214, 138, 0.95);
+  background: radial-gradient(
+    circle,
+    rgba(255, 224, 166, 0.36) 0%,
+    rgba(244, 140, 24, 0.2) 60%,
+    transparent 100%
+  );
+  box-shadow: 0 0 18px rgba(244, 140, 24, 0.72);
+  will-change: transform, opacity;
+}
+
+.fx-badge-content {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.fx-burst {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
+  z-index: 1;
+  pointer-events: none;
+  overflow: visible;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.fx-burst-core {
+  position: absolute;
+  left: -18px;
+  top: -11px;
+  width: 36px;
+  height: 22px;
+  border-radius: 999px;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(255, 190, 92, 0.68) 48%,
+    transparent 80%
+  );
+}
+
+.fx-burst-ring {
+  position: absolute;
+  left: -22px;
+  top: -13px;
+  width: 44px;
+  height: 26px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 206, 122, 0.94);
+  box-shadow: 0 0 12px rgba(244, 140, 24, 0.75);
+}
+
+.fx-spark {
+  position: absolute;
+  left: 0;
+  top: -1.3px;
+  width: 9px;
+  height: 2.6px;
+  border-radius: 999px;
+  transform-origin: left center;
+  transform: rotate(var(--spark-angle)) translateX(18px);
+}
+
+.fx-spark.is-gold {
+  background: linear-gradient(90deg, #ffffff 0%, #ffc15e 58%, #f48c18 100%);
+  box-shadow: 0 0 7px rgba(244, 140, 24, 0.9);
+}
+
+.fx-spark.is-blue {
+  background: linear-gradient(90deg, #ffffff 0%, #8bcaff 58%, #2648e6 100%);
+  box-shadow: 0 0 7px rgba(64, 137, 221, 0.9);
+}
+
+/* 3. Bottom Project Card Tech Stack Chips */
+.proj-tags-row {
+  margin-top: auto;
+  padding-top: 7px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 6px;
+  overflow: visible;
+}
+
+.proj-stack-chip {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 9.8px;
+  padding: 2.5px 8px;
+  border-radius: 999px;
+  background: rgba(64, 137, 221, 0.13);
+  border: 1px solid rgba(64, 137, 221, 0.34);
+  color: #dceaff;
+  white-space: nowrap;
+}
+
+/* 4. Strict 100dvh Fit Safeguard on Compact Mobile Screens (< 768px) */
+@media (max-width: 767px) {
+  .solutions-header {
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .project-row-card {
+    padding: 11px 14px;
+    gap: 5px;
+  }
+
+  .pager-dots {
+    margin-top: 8px;
+  }
+}
+
+/* 5. Accessibility: Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .fx-card,
+  .fx-badge {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+
+  .fx-burst,
+  .badge-boom-glow,
+  .card-slam-flash {
+    display: none !important;
+  }
+}

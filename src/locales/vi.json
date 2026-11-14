@@ -1,0 +1,468 @@
+{
+  "meta": {
+    "lang": "vi",
+    "siteTitle": "Hoàng Văn Điệu — Kỹ sư AI & Kiến trúc sư Backend",
+    "description": "Portfolio 3D Interactive của Hoàng Văn Điệu (HOANGDIEUIT) — Kỹ sư AI & Backend chuyên về FastAPI, Django, LLM, RAG và hệ thống Multi-Agent.",
+    "wordmark": "HOANGDIEU",
+    "wordmarkAccent": ".",
+    "favicon": "/favicon.svg",
+    "cvUrl": "https://s3.hoangdieuit.io.vn/portfolio-uploads/cv/96b004ead99f.pdf",
+    "email": "hoangdieu22022002@gmail.com",
+    "phone": "0387 367 162",
+    "websiteUrl": "https://hoangdieuit.io.vn",
+    "githubUrl": "https://github.com/CoderFake",
+    "linkedinUrl": "https://linkedin.com/in/hoangdieu22022002",
+    "location": "Mễ Trì Thượng, Từ Liêm, Hà Nội"
+  },
+  "ui": {
+    "talkLabel": "Liên hệ",
+    "cvShortLabel": "CV PDF",
+    "switchLangAria": "Chuyển đổi ngôn ngữ",
+    "toggleMenuAria": "Mở trình đơn điều hướng",
+    "selectedWorkTag": "DỰ ÁN TIÊU BIỂU",
+    "neutronSectorTag": "SAO NEUTRON // CHI TIẾT HỆ THỐNG",
+    "orbitBackLabel": "Quay lại",
+    "rolePrefix": "Vai trò:",
+    "closeModalLabel": "Đóng",
+    "backToStageLabel": "Quay lại",
+    "viewProjectLabel": "Xem dự án",
+    "dossierSysPrefix": "SYS",
+    "dossierEscHint": "ESC",
+    "dossierImpactLabel": "THÔNG SỐ ĐẠT ĐƯỢC",
+    "dossierSpecsLabel": "KIẾN TRÚC & TRIỂN KHAI",
+    "dossierStackLabel": "CÔNG NGHỆ LÕI",
+    "showAllTemplate": "Xem toàn bộ {count} hệ thống",
+    "showLessLabel": "Thu gọn danh sách",
+    "prevPageAria": "Trang trước",
+    "nextPageAria": "Trang tiếp theo",
+    "hud": {
+      "signalTag": "HOANGDIEU // AI × EXECUTION",
+      "bootCommand": "$ init hoangdieu-studio --gpu-particles 30000 --showreel",
+      "bootStatus": "ĐỒNG BỘ HẠT 3D & PIPELINE ĐỒ HỌA",
+      "bootOnline": "[ OK ] HỆ THỐNG SẴN SÀNG",
+      "tempoLabel": "120 BPM — 4/4",
+      "lockActive": "LOCK ●",
+      "lockSeek": "ACQ ○",
+      "scanPrefix": "SCAN",
+      "replayAria": "Phát lại hiệu ứng chuyển chữ",
+      "fxModes": [
+        "FX 01 // SHUTTER WIPE",
+        "FX 02 // RUST-WASM 3D LENS ZOOM",
+        "FX 03 // SLICE + 3D SLAM",
+        "FX 04 // 3D SPIRAL RIBBON",
+        "FX 05 // ECHO + MONOLITH ↑↓",
+        "FX 06 // CORE CONVERGE + HOVER-FRAME",
+        "FX 07 // ZIPPER + HORIZON BEAM"
+      ]
+    },
+    "nav": [
+      { "label": "Mở đầu", "hash": "#home" },
+      { "label": "Giới thiệu", "hash": "#about" },
+      { "label": "Dự án", "hash": "#solutions" },
+      { "label": "Chuyên môn", "hash": "#expertise" },
+      { "label": "Sự nghiệp & Giải thưởng", "hash": "#journey" },
+      { "label": "Liên hệ", "hash": "#contacts" }
+    ]
+  },
+  "scenes": {
+    "opening": {
+      "avatarCard": {
+        "src": "/images/user.png",
+        "alt": "Hoàng Văn Điệu — Kỹ sư AI & Kiến trúc sư Backend",
+        "hudCode": "BRIDGE // CMD-01",
+        "hudSync": "SYNC 99.8%",
+        "pilotLabel": "CMDR // HOÀNG VĂN ĐIỆU",
+        "statusBadge": "BIO-LOCK",
+        "standbyLabel": "ĐANG KHÓA TÍN HIỆU",
+        "backCoreTag": "LÕI TÀU VŨ TRỤ // HVD-01",
+        "replaySpinAria": "Xoay màn hình buồng lái ảnh đại diện"
+      },
+      "eyebrow": "HOÀNG VĂN ĐIỆU · KỸ SƯ AI & BACKEND @ WEUPBOOK",
+      "titleOutline": "KIẾN TẠO",
+      "titleSolid": "HỆ THỐNG",
+      "titleLine2": "AI THỰC CHIẾN",
+      "subtitle": "Tại **WeUpBook**, tôi thiết kế và vận hành các hệ thống **AI Agent**, **pipeline RAG** và **microservices Python** ở quy mô sản xuất — kết hợp nền tảng backend vững chắc với trí tuệ LLM hiện đại.",
+      "ctaPrimary": "Khám phá Dự án",
+      "ctaPrimaryTarget": "#solutions",
+      "ctaSecondary": "Hồ sơ CV (PDF)"
+    },
+    "manifesto": {
+      "ariaLabel": "Ứng dụng kiến trúc Microservices Python, điều phối Multi-Agent và truy xuất Vector tốc độ cao để giảm hơn 90% chi phí LLM và giữ độ trễ dưới 2 giây.",
+      "vfLeft": "RUST-WASM // 01 TUYÊN NGÔN",
+      "vfBadges": ["WASM32 VẬT LÝ", "GLSL TÁN SẮC", "60FPS INSTANCED"],
+      "vfRight": "ANAMORPHIC 2.39:1",
+      "interactiveHint": "DI CHUỘT SOI THẤU KÍNH 3D · CLICK TẠO SÓNG XUNG KÍCH",
+      "shockBtn": "⚡ XUNG KÍCH",
+      "replayBtn": "↻ PHÁT LẠI",
+      "row1Solid": "MICROSERVICES PYTHON",
+      "row1Op": "×",
+      "row1Outline": "MULTI-AGENT",
+      "row2Tag": "+",
+      "row2Solid": "VECTOR RAG TỐC ĐỘ CAO",
+      "kpiGoldVal": ">90%",
+      "kpiGoldTitle": "CHI PHÍ LLM API",
+      "kpiGoldSub": "TỐI ƯU SEMANTIC CACHE",
+      "kpiCyanVal": "<2.0s",
+      "kpiCyanTitle": "ĐỘ TRỄ PHẢN HỒI",
+      "kpiCyanSub": "CHUẨN VẬN HÀNH P99",
+      "statement": "ỨNG DỤNG KIẾN TRÚC MICROSERVICES PYTHON, ĐIỀU PHỐI MULTI-AGENT VÀ TRUY XUẤT VECTOR TỐC ĐỘ CAO ĐỂ GIẢM HƠN 90% CHI PHÍ LLM API & ĐƯA ĐỘ TRỄ PHẢN HỒI XUỐNG DƯỚI 2 GIÂY."
+    },
+    "about": {
+      "eyebrow": "01 / GIỚI THIỆU — HVD®",
+      "titleOutline": "KỸ SƯ",
+      "titleSolid": "AI",
+      "subtitle": "Tốt nghiệp Kỹ sư CNTT tại **Học viện Công nghệ Bưu chính Viễn thông (PTIT, 2020–2025)**, hiện là Kỹ sư AI tại **WeUpBook** sau hành trình thực chiến tại **NewWave Solutions JSC** và **Bamboo Viet Technology JSC**.",
+      "metrics": [
+        { "prefix": "Dự án AI & Backend thực tế", "value": "13+ Dự án" },
+        { "prefix": "Nền tảng Multi-Agent & RAG", "value": "7+ Hệ thống" },
+        { "prefix": "Giải thưởng Hackathon & MVP", "value": "5+ Giải thưởng" },
+        { "prefix": "Lập trình & Nghiên cứu", "value": "4+ Năm" }
+      ],
+      "aiStack": ["Claude", "ChatGPT", "Gemini", "Cursor", "LangGraph", "Google ADK", "CopilotKit", "FastAPI", "Django", "Milvus", "Qdrant", "Docker"]
+    },
+    "architecture": {
+      "eyebrow": "02 / NĂNG LỰC KỸ THUẬT & DỊCH VỤ",
+      "marqueeLabel": "Lĩnh vực chuyên môn",
+      "pillars": [
+        {
+          "code": "01 / LLM & ĐA TÁC NHÂN",
+          "title": "Hệ thống Multi-Agent & RAG",
+          "stack": "LangGraph · LangChain · Google ADK · CopilotKit · LlamaIndex · Docling · MinerU · Crawl4AI",
+          "desc": "Thiết kế tác nhân AI tự trị, giao diện tương tác CopilotKit (AG-UI/A2UI) và tìm kiếm ngữ nghĩa chuẩn xác."
+        },
+        {
+          "code": "02 / NGÔN NGỮ & BACKEND",
+          "title": "Backend Microservices Python",
+          "stack": "Python · C/C++ · JavaScript · FastAPI · Django · Flask · Flet · PyQt6",
+          "desc": "Phát triển RESTful & Streaming API hiệu năng cao, kiến trúc sạch và chịu tải lớn ở môi trường sản xuất."
+        },
+        {
+          "code": "03 / DỮ LIỆU, VECTOR & QUEUE",
+          "title": "Vector DB & Xử lý Bất đồng bộ",
+          "stack": "PostgreSQL · MySQL · Milvus · Qdrant · Faiss · Redis · RabbitMQ · Kafka · MinIO · Celery",
+          "desc": "Tối ưu truy xuất vector tốc độ cao, hàng đợi phân tán và semantic caching giảm >90% chi phí API."
+        },
+        {
+          "code": "04 / AI/ML, DEVOPS & CLOUD",
+          "title": "Tối ưu LLM & Vận hành Cloud",
+          "stack": "PyTorch · TensorFlow · YOLO · Hugging Face · Docker · AWS · Google Cloud · Grafana · Prometheus",
+          "desc": "Đóng gói container Docker, giám sát thời gian thực và triển khai từ thiết bị biên (Edge) đến Cloud."
+        }
+      ]
+    },
+    "works": {
+      "eyebrow": "03 / DỰ ÁN TIÊU BIỂU (2022—2026)",
+      "titleSolid": "DỰ ÁN",
+      "titleOutline": "TIÊU BIỂU",
+      "subtitle": "Trọn bộ **hệ thống sản xuất thực tế** từ điều phối **Multi-Agent (LangGraph, Google ADK)**, **Agentic RAG** đến **Computer Vision & IoT**. Nhấn vào từng dự án để xem kiến trúc chi tiết & sản phẩm.",
+      "orbitHint": "KÉO XOAY DẢI 3D · CHỌN ĐỂ XEM CHI TIẾT",
+      "initialVisibleCount": 6,
+      "filters": [
+        { "id": "all", "label": "Tất cả" },
+        { "id": "agent", "label": "Multi-Agent & LLM" },
+        { "id": "rag", "label": "RAG & Tri thức" },
+        { "id": "backend", "label": "Backend, Vision & IoT" }
+      ],
+      "items": [
+        {
+          "id": "agent-marketing",
+          "group": "agent",
+          "en": "MULTI-AGENT / ADS",
+          "title": "Agent Marketing",
+          "category": "LangGraph · FastAPI · Next.js · CopilotKit · Milvus",
+          "role": "AI Engineer @ WeUpBook",
+          "badge": "MULTI-AGENT / ADS",
+          "link": "https://agent-mkt.weupbook.com",
+          "ctaLabel": "MỞ AGENT MARKETING ↗",
+          "metrics": "Tự động hóa sáng tạo & đăng tải đa tài khoản FB/IG Ads",
+          "description": "Nền tảng đa tác nhân điều phối các agent chuyên biệt để tạo copy & hình ảnh, chấm điểm nội dung dựa trên cơ sở tri thức nội bộ và tự động đăng tải đồng thời lên nhiều tài khoản Facebook/Instagram Ads.",
+          "highlights": [
+            "Điều phối các sub-agent chuyên biệt viết copy, sinh visual và tự động chấm điểm chất lượng quảng cáo dựa trên RAG nội bộ.",
+            "Tích hợp giao diện tương tác trực tiếp với CopilotKit và hàng đợi bất đồng bộ RabbitMQ xử lý xuất bản đa tài khoản.",
+            "Đóng gói microservices với FastAPI, Next.js, Milvus và Docker sẵn sàng mở rộng."
+          ],
+          "stack": ["LangGraph", "FastAPI", "Next.js", "CopilotKit", "Milvus", "RabbitMQ", "Docker"]
+        },
+        {
+          "id": "notebook-service",
+          "group": "rag",
+          "en": "AI STUDIO / EBOOK",
+          "title": "Notebook Service",
+          "category": "LangGraph · FastAPI · Qdrant · CopilotKit · Redis",
+          "role": "AI Engineer @ WeUpBook",
+          "badge": "-90% COST · <2S LATENCY",
+          "link": "https://weupbook.vn/vn/reader/ebook-12-nguyen-tac-nhin-nguoi-doc-vi-nguoi-thau-hieu-bat-ky-ai-de-nam-quyen-kiem-soat-ebk-000067/studio",
+          "ctaLabel": "TRẢI NGHIỆM AI STUDIO ↗",
+          "metrics": "Giảm >90% chi phí LLM API · Độ trễ phản hồi < 2 giây",
+          "description": "Trợ lý sách AI cung cấp bản tóm tắt, sinh sơ đồ tư duy phân cấp và chatbot Q&A theo ngữ cảnh sau mua; giảm hơn 90% chi phí API và đưa độ trễ xuống dưới 2 giây nhờ chiến lược cache-first.",
+          "highlights": [
+            "Tự động tổng hợp nội dung sách, sinh sơ đồ tư duy (Mind-map) phân cấp và giải đáp chuyên sâu theo ngữ cảnh chương sách.",
+            "Chiến lược Semantic & Cache-first trên Redis + Qdrant giúp cắt giảm hơn 90% chi phí gọi LLM và giữ độ trễ dưới 2 giây.",
+            "Tích hợp trực tiếp vào trình đọc sách điện tử WeUpBook Studio."
+          ],
+          "stack": ["LangGraph", "FastAPI", "Qdrant", "CopilotKit", "Redis", "RabbitMQ", "PostgreSQL"]
+        },
+        {
+          "id": "multi-agent-platform",
+          "group": "agent",
+          "en": "ORCHESTRATOR / CLOUD",
+          "title": "Multi Agent Platform",
+          "category": "Google ADK · LangChain · FastAPI · Milvus · RabbitMQ",
+          "role": "AI Architect",
+          "badge": "ORCHESTRATOR / CLOUD",
+          "link": "https://agentsplatform.cloud/",
+          "ctaLabel": "MỞ AGENTS PLATFORM ↗",
+          "metrics": "Root Orchestrator điều phối đa tác nhân phân tán",
+          "description": "Hệ thống đa tác nhân phân tán với Root Orchestrator phân rã yêu cầu cho các sub-agent chuyên biệt (Web Search, GitLab, Redmine, HR, Data Analyst) kết hợp RAG qua Milvus trên nền microservices.",
+          "highlights": [
+            "Kiến trúc Root Orchestrator phân rã tác vụ thông minh cho các tác nhân chuyên biệt: Web Search, GitLab, Redmine, HR và Data Analyst.",
+            "Xây dựng trên Google ADK, LangChain và FastAPI kết hợp lưu trữ đối tượng MinIO và vector database Milvus."
+          ],
+          "stack": ["Google ADK", "LangChain", "FastAPI", "Milvus", "RabbitMQ", "Redis", "MinIO"]
+        },
+        {
+          "id": "assistant-chatbot",
+          "group": "agent",
+          "en": "A2UI / COMMERCE AI",
+          "title": "Assistant Chatbot",
+          "category": "LangGraph · A2UI · AG-UI · FastAPI · Milvus",
+          "role": "AI Engineer",
+          "badge": "A2UI / COMMERCE AI",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "XEM GITHUB ↗",
+          "metrics": "Giao diện Agent-to-User (A2UI) trực quan ngay trong khung chat",
+          "description": "Giao diện Agent-to-User (A2UI) kết hợp LangGraph và CopilotKit trực quan hóa sản phẩm ngay trong khung chat (thẻ tương tác, lưới sản phẩm, giỏ hàng) cùng node lọc ý định bằng LLM.",
+          "highlights": [
+            "Hiển thị trực tiếp thẻ sản phẩm tương tác, lưới so sánh và giỏ hàng ngay trong luồng hội thoại qua chuẩn A2UI / AG-UI.",
+            "Tích hợp node lọc ý định (Intent Filtering) trên đồ thị LangGraph kết hợp Milvus, Redis và PostgreSQL."
+          ],
+          "stack": ["LangGraph", "A2UI", "AG-UI", "FastAPI", "Milvus", "Redis", "PostgreSQL"]
+        },
+        {
+          "id": "inhouse-chatbot-mvp",
+          "group": "rag",
+          "en": "AGENTIC RAG / MVP",
+          "title": "Inhouse Chatbot (MVP)",
+          "category": "Django · FastAPI · Milvus · MinIO · Gemini API",
+          "role": "Lead AI & Backend Developer",
+          "badge": "AGENTIC RAG / MVP",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "XEM GITHUB ↗",
+          "metrics": "Tra cứu đa ngôn ngữ có trích dẫn nguồn & streaming",
+          "description": "Hệ thống Agentic RAG hỗ trợ tra cứu và hỏi đáp tài liệu doanh nghiệp đa ngôn ngữ có trích dẫn nguồn và phản hồi streaming, kết hợp định tuyến ngữ nghĩa thông minh.",
+          "highlights": [
+            "Định tuyến ngữ nghĩa (Semantic Routing) và trích dẫn nguồn chính xác trên kho tài liệu doanh nghiệp đa ngôn ngữ.",
+            "Phản hồi token streaming thời gian thực trên nền tảng Django, FastAPI, Milvus, MinIO và Gemini API."
+          ],
+          "stack": ["Django", "FastAPI", "Milvus", "MinIO", "LangChain", "Gemini API", "Docker"]
+        },
+        {
+          "id": "nvidia-rag",
+          "group": "rag",
+          "en": "KNOWLEDGE / RAG",
+          "title": "Nvidia RAG",
+          "category": "FastAPI · Milvus · Ollama · Hugging Face · LangChain",
+          "role": "AI & Backend Developer @ NewWave",
+          "badge": "NVIDIA AI BLUEPRINT",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "XEM GITHUB ↗",
+          "metrics": "Quản trị tri thức liên phòng ban chuẩn NVIDIA AI Blueprints",
+          "description": "Hệ thống quản trị tri thức nội bộ toàn công ty tái thiết kế theo chuẩn NVIDIA AI Blueprints (RAG), tối ưu khả năng truy xuất tài liệu liên phòng ban và mở rộng quy mô lớn.",
+          "highlights": [
+            "Thiết kế theo chuẩn kiến trúc NVIDIA AI Blueprints (RAG) phục vụ tra cứu tri thức nội bộ toàn doanh nghiệp.",
+            "Kết hợp mô hình cục bộ qua Ollama / Hugging Face với Milvus, Redis và MinIO."
+          ],
+          "stack": ["FastAPI", "Milvus", "Ollama", "Hugging Face", "LangChain", "Redis", "MinIO"]
+        },
+        {
+          "id": "embed-chatbot",
+          "group": "rag",
+          "en": "SAAS WIDGET / RAG",
+          "title": "Embed ChatBot",
+          "category": "FastAPI · LangGraph · Crawl4AI · Milvus · RabbitMQ",
+          "role": "AI Engineer",
+          "badge": "SAAS WIDGET / RAG",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "XEM GITHUB ↗",
+          "metrics": "Tự động thu thập web (Crawl4AI) & chấm điểm Lead Scoring",
+          "description": "Nền tảng microservices cho phép doanh nghiệp nhúng AI chatbot lên website với khả năng tự động thu thập dữ liệu web (Crawl4AI), nạp tài liệu và chấm điểm khách hàng tiềm năng (lead scoring).",
+          "highlights": [
+            "Tự động cào và làm sạch dữ liệu website doanh nghiệp bằng Crawl4AI để huấn luyện kho tri thức tức thì.",
+            "Tích hợp luồng đánh giá và chấm điểm khách hàng tiềm năng (Lead Scoring) tự động bằng LangGraph."
+          ],
+          "stack": ["FastAPI", "LangGraph", "Crawl4AI", "Milvus", "RabbitMQ", "Redis", "Docker"]
+        },
+        {
+          "id": "ai-hledu-service",
+          "group": "agent",
+          "en": "EDTECH / SPEECH AI",
+          "title": "AI Hledu Service",
+          "category": "Google ADK · FastAPI · SupperSpeech · MySQL",
+          "role": "AI Engineer",
+          "badge": "EDTECH / SPEECH AI",
+          "link": "https://hleducation.edu.vn/",
+          "ctaLabel": "MỞ HLEDUCATION ↗",
+          "metrics": "Chấm điểm IELTS Writing & Speaking tự động chuẩn quốc tế",
+          "description": "Công cụ chấm điểm và đánh giá kỹ năng IELTS Writing & Speaking tự động bằng AI theo tiêu chí chuẩn quốc tế, trả về band điểm ước tính và nhận xét chi tiết tức thì.",
+          "highlights": [
+            "Phân tích phát âm, độ trôi chảy (SupperSpeech) và cấu trúc bài luận IELTS theo bộ tiêu chí chấm thi quốc tế.",
+            "Trả về band điểm chi tiết và gợi ý sửa lỗi tức thì qua FastAPI & Google ADK."
+          ],
+          "stack": ["Google ADK", "FastAPI", "SupperSpeech", "MySQL"]
+        },
+        {
+          "id": "mia-home",
+          "group": "backend",
+          "en": "VISION / SMART IOT",
+          "title": "Mia Home",
+          "category": "YOLO · FastAPI · Eclipse MQTT · Home Assistant",
+          "role": "Computer Vision & IoT Engineer",
+          "badge": "VISION / SMART IOT",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "XEM GITHUB ↗",
+          "metrics": "Nhận diện xâm nhập ban đêm thời gian thực bằng YOLO",
+          "description": "Hệ thống an ninh nhà thông minh ứng dụng Computer Vision (YOLO) phát hiện xâm nhập ban đêm qua luồng video thời gian thực, gửi cảnh báo tức thì và kích hoạt còi/đèn qua Home Assistant.",
+          "highlights": [
+            "Xử lý luồng camera thời gian thực bằng mô hình YOLO phát hiện xâm nhập chính xác trong điều kiện thiếu sáng.",
+            "Kết nối giao thức Eclipse MQTT và Home Assistant để kích hoạt còi, đèn và cảnh báo tức thì."
+          ],
+          "stack": ["YOLO", "FastAPI", "Eclipse MQTT", "Home Assistant"]
+        },
+        {
+          "id": "career-log",
+          "group": "backend",
+          "en": "HR TECH / AI CV",
+          "title": "Career Log",
+          "category": "Django · FastAPI · Next.js · PostgreSQL · Gemini API",
+          "role": "Full-stack & AI Developer",
+          "badge": "HR TECH / AI CV",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "XEM GITHUB ↗",
+          "metrics": "Phân tích bố cục & tối ưu từ khóa CV thông minh bằng AI",
+          "description": "Ứng dụng web xây dựng hồ sơ ứng viên thông minh tích hợp AI phân tích bố cục & từ khóa CV, đi kèm hệ thống quản trị quy đổi điểm thưởng tự động.",
+          "highlights": [
+            "Tích hợp Gemini API đánh giá mức độ khớp JD, gợi ý từ khóa và tối ưu bố cục CV.",
+            "Hệ thống backend kép Django + FastAPI kết hợp giao diện Next.js và PostgreSQL."
+          ],
+          "stack": ["Django", "FastAPI", "Next.js", "PostgreSQL", "Gemini API", "Docker"]
+        },
+        {
+          "id": "reservation-convert",
+          "group": "backend",
+          "en": "HEALTHTECH / ETL",
+          "title": "Reservation Convert Service",
+          "category": "Django · Redis · MySQL · Docker",
+          "role": "Backend Developer",
+          "badge": "HEALTHTECH / ETL",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "XEM GITHUB ↗",
+          "metrics": "Chuẩn hóa hồ sơ y tế đa nguồn hiệu năng cao",
+          "description": "Dịch vụ chuyển đổi và chuẩn hóa hồ sơ y tế đa nguồn sang lược đồ cơ sở dữ liệu thống nhất, hỗ trợ xử lý hàng loạt hiệu năng cao và giảm thiểu sai sót nhập liệu.",
+          "highlights": [
+            "Pipeline ETL xử lý hàng loạt dữ liệu đặt khám và hồ sơ y tế không đồng nhất sang lược đồ chuẩn.",
+            "Tối ưu tốc độ xử lý batch với Django, Redis và MySQL đóng gói trên Docker."
+          ],
+          "stack": ["Django", "Redis", "MySQL", "Docker"]
+        },
+        {
+          "id": "yamaha-car-lighting",
+          "group": "backend",
+          "en": "HARDWARE / LED OSC",
+          "title": "Yamaha Car Lighting System",
+          "category": "Python · Flet · OSC Protocol",
+          "role": "Embedded & Python Developer",
+          "badge": "HARDWARE / LED OSC",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "XEM GITHUB ↗",
+          "metrics": "Điều khiển cụm đèn LED phần cứng chuẩn giao thức OSC",
+          "description": "Công cụ điều khiển ánh sáng LED bằng Python cho phép tinh chỉnh chính xác thông số hiệu ứng và phát tín hiệu điều khiển phần cứng chuẩn giao thức Python OSC.",
+          "highlights": [
+            "Giao diện điều khiển trực quan xây dựng bằng Flet cho phép tinh chỉnh kịch bản ánh sáng theo thời gian thực.",
+            "Truyền tín hiệu điều khiển độ trễ cực thấp tới phần cứng qua giao thức Open Sound Control (OSC)."
+          ],
+          "stack": ["Python", "Flet", "OSC Protocol"]
+        },
+        {
+          "id": "yamaha-led-simulator",
+          "group": "backend",
+          "en": "SIMULATOR / PYQT6",
+          "title": "Yamaha Car LED Simulator",
+          "category": "Python · PyQt6 · Real-time Simulation",
+          "role": "Python Systems Developer",
+          "badge": "SIMULATOR / PYQT6",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "XEM GITHUB ↗",
+          "metrics": "Mô phỏng cụm đèn LED xe Yamaha thời gian thực",
+          "description": "Trình giả lập trực quan nhận tín hiệu OSC thời gian thực, mô phỏng trạng thái cụm đèn LED xe Yamaha và cho phép thiết kế ánh xạ tín hiệu tùy biến.",
+          "highlights": [
+            "Nhận luồng tín hiệu OSC trực tiếp và dựng hình mô phỏng chính xác trạng thái từng vùng đèn LED trên giao diện PyQt6.",
+            "Hỗ trợ kỹ sư kiểm thử hiệu ứng ánh sáng mà không cần kết nối phần cứng vật lý."
+          ],
+          "stack": ["Python", "PyQt6", "Real-time Simulation"]
+        }
+      ]
+    },
+    "experience": {
+      "eyebrow": "04 / KINH NGHIỆM & GIẢI THƯỞNG",
+      "titleSolid": "HÀNH TRÌNH &",
+      "titleOutline": "GIẢI THƯỞNG",
+      "subtitle": "Ba chặng đường kỹ thuật tại **WeUpBook**, **NewWave Solutions JSC** và **Bamboo Viet Technology JSC**, cùng nền tảng Kỹ sư CNTT tại **PTIT (2020–2025)** và **05 giải thưởng Hackathon & MVP**.",
+      "deckUi": { "railLabel": "VÁN LƯỚT KHUNG VUÔNG // 04 CHẶNG", "stepLabel": "CHẶNG", "nextLabel": "TIẾP", "prevAria": "Chặng sự nghiệp trước", "nextAria": "Chặng sự nghiệp tiếp theo", "eduShortTag": "PTIT", "academicRoleTag": "NỀN TẢNG HỌC VẤN", "eduFocusTag": "PYTHON · AI · KIẾN TRÚC BACKEND" },
+      "items": [
+        {
+          "period": "2026 — HIỆN TẠI",
+          "role": "Kỹ sư AI (AI Engineer)",
+          "company": "WeUpBook",
+          "project": "MULTI-AGENT PLATFORM · NOTEBOOK AI STUDIO · A2UI COMMERCE",
+          "summary": "Thiết kế & vận hành ứng dụng AI production-ready (FastAPI, LangGraph, Google ADK, Milvus, Qdrant); tối ưu >90% chi phí gọi LLM và giữ độ trễ dưới 2 giây."
+        },
+        {
+          "period": "2024 — 2026",
+          "role": "Backend Developer & Kỹ sư AI",
+          "company": "NewWave Solutions JSC",
+          "project": "ENTERPRISE MICROSERVICES (JP MARKET) · NVIDIA RAG · AGENTIC MVP",
+          "summary": "Phát triển backend Python (Django, FastAPI) cho khách hàng Nhật Bản; tích hợp PostgreSQL, Redis, RabbitMQ, MinIO, Docker và dẫn dắt kiến trúc các dự án Agentic RAG nội bộ."
+        },
+        {
+          "period": "2022 — 2023",
+          "role": "Kỹ sư Nhúng & Computer Vision",
+          "company": "Bamboo Viet Technology JSC",
+          "project": "INDUSTRIAL IOT · EDGE COMPUTER VISION · SMART HARDWARE",
+          "summary": "Phát triển phần mềm nhúng C/C++ & Python cho thiết bị IoT (MQTT/Serial) và tối ưu pipeline thị giác máy tính thời gian thực với OpenCV & Deep Learning."
+        }
+      ]
+    },
+    "credentials": {
+      "vaultUi": { "vaultTag": "TỦ CHỨNG NHẬN HOLOGRAM // 05", "serialPrefix": "MÃ XÁC THỰC", "verifiedStamp": "CHỨNG NHẬN XÁC THỰC", "inspectHint": "CHỌN GIẢI ĐỂ XEM CHI TIẾT" },
+      "education": {
+        "period": "PTIT · 2020 — 2025",
+        "school": "Học viện Công nghệ Bưu chính Viễn thông (PTIT)",
+        "degree": "Kỹ sư Công nghệ Thông tin · 2020–2025",
+        "detail": "Chuyên sâu Python, Trí tuệ Nhân tạo (AI) & Kiến trúc Hệ thống Backend"
+      },
+      "awards": [
+        { "year": "2026", "title": "Giải Nhất — AI-First Hackathon", "issuer": "NewWave Solutions JSC", "badge": "FIRST PRIZE · CHAMPION", "serial": "NW-AIFIRST-2026-01" },
+        { "year": "2025–2026", "title": "Giải Nhất — AI Agentic Hackathon", "issuer": "NewWave Solutions JSC", "badge": "FIRST PRIZE · AGENTIC AI", "serial": "NW-AGENTIC-2025-01" },
+        { "year": "11 / 2025", "title": "MVP of the Month", "issuer": "NewWave Solutions JSC", "badge": "MOST VALUABLE PLAYER", "serial": "NW-MVP-2025-11" },
+        { "year": "2024–2025", "title": "Giải Tân binh Xuất sắc (Rookie Award)", "issuer": "NewWave Member of the Year", "badge": "ROOKIE OF THE YEAR", "serial": "NW-MOTY-2024-RK" },
+        { "year": "2023–2024", "title": "Giải Ba — VNU AI Hackathon", "issuer": "Đại học Quốc gia Hà Nội (VNU)", "badge": "THIRD PRIZE · NATIONAL", "serial": "VNU-AIHACK-2024-03" }
+      ]
+    },
+    "contact": {
+      "kicker": "06 // HỢP TÁC CÙNG TÔI — KẾT NỐI TRỰC TIẾP",
+      "cvLabel": "Xem Hồ sơ CV (PDF)",
+      "copyEmailLabel": "Sao chép Email",
+      "copiedEmailLabel": "Đã sao chép!",
+      "footerLocationTitle": "Địa điểm",
+      "footerLocationName": "Hoàng Văn Điệu (HOANGDIEUIT)",
+      "footerDirectTitle": "Liên hệ trực tiếp",
+      "footerSocialTitle": "Hồ sơ & Hệ sinh thái",
+      "socials": [
+        { "name": "GitHub", "url": "https://github.com/CoderFake" },
+        { "name": "LinkedIn", "url": "https://linkedin.com/in/hoangdieu22022002" },
+        { "name": "Website", "url": "https://hoangdieuit.io.vn" }
+      ],
+      "copyright": "© 2026 Hoàng Văn Điệu · Real-Time WebGL 3D Particle Portfolio"
+    }
+  }
+}

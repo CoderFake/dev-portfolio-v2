@@ -1,0 +1,468 @@
+{
+  "meta": {
+    "lang": "en",
+    "siteTitle": "Hoang Van Dieu — AI Engineer & Backend Architect",
+    "description": "3D Interactive Portfolio of Hoang Van Dieu (HOANGDIEUIT) — AI Engineer & Backend Developer specializing in FastAPI, Django, LLMs, RAG, and Multi-Agent Systems.",
+    "wordmark": "HOANGDIEU",
+    "wordmarkAccent": ".",
+    "favicon": "/favicon.svg",
+    "cvUrl": "https://s3.hoangdieuit.io.vn/portfolio-uploads/cv/96b004ead99f.pdf",
+    "email": "hoangdieu22022002@gmail.com",
+    "phone": "0387 367 162",
+    "websiteUrl": "https://hoangdieuit.io.vn",
+    "githubUrl": "https://github.com/CoderFake",
+    "linkedinUrl": "https://linkedin.com/in/hoangdieu22022002",
+    "location": "Me Tri Thuong, Tu Liem, Hanoi"
+  },
+  "ui": {
+    "talkLabel": "Let's talk",
+    "cvShortLabel": "CV PDF",
+    "switchLangAria": "Switch language",
+    "toggleMenuAria": "Toggle navigation menu",
+    "selectedWorkTag": "SELECTED WORK",
+    "neutronSectorTag": "NEUTRON PULSAR // SYSTEM DOSSIER",
+    "orbitBackLabel": "Back",
+    "rolePrefix": "Role:",
+    "closeModalLabel": "Close",
+    "backToStageLabel": "Back",
+    "viewProjectLabel": "View Project",
+    "dossierSysPrefix": "SYS",
+    "dossierEscHint": "ESC",
+    "dossierImpactLabel": "IMPACT TELEMETRY",
+    "dossierSpecsLabel": "SYSTEM ARCHITECTURE",
+    "dossierStackLabel": "CORE STACK",
+    "showAllTemplate": "View all {count} systems",
+    "showLessLabel": "Show fewer systems",
+    "prevPageAria": "Previous page",
+    "nextPageAria": "Next page",
+    "hud": {
+      "signalTag": "HOANGDIEU // AI × EXECUTION",
+      "bootCommand": "$ init hoangdieu-studio --gpu-particles 30000 --showreel",
+      "bootStatus": "SYNCING 3D POINT-CLOUD & SHADER PIPELINE",
+      "bootOnline": "[ OK ] SYSTEM ONLINE",
+      "tempoLabel": "120 BPM — 4/4",
+      "lockActive": "LOCK ●",
+      "lockSeek": "ACQ ○",
+      "scanPrefix": "SCAN",
+      "replayAria": "Replay text transition",
+      "fxModes": [
+        "FX 01 // SHUTTER WIPE",
+        "FX 02 // RUST-WASM 3D LENS ZOOM",
+        "FX 03 // SLICE + 3D SLAM",
+        "FX 04 // 3D SPIRAL RIBBON",
+        "FX 05 // ECHO + MONOLITH ↑↓",
+        "FX 06 // CORE CONVERGE + HOVER-FRAME",
+        "FX 07 // ZIPPER + HORIZON BEAM"
+      ]
+    },
+    "nav": [
+      { "label": "Home", "hash": "#home" },
+      { "label": "About", "hash": "#about" },
+      { "label": "Solutions", "hash": "#solutions" },
+      { "label": "Expertise", "hash": "#expertise" },
+      { "label": "Journey & Honors", "hash": "#journey" },
+      { "label": "Contact", "hash": "#contacts" }
+    ]
+  },
+  "scenes": {
+    "opening": {
+      "avatarCard": {
+        "src": "/images/user.png",
+        "alt": "Hoang Van Dieu — AI Engineer & Backend Architect",
+        "hudCode": "BRIDGE // CMD-01",
+        "hudSync": "SYNC 99.8%",
+        "pilotLabel": "CMDR // HOANG VAN DIEU",
+        "statusBadge": "BIO-LOCK",
+        "standbyLabel": "LOCKING PILOT FEED",
+        "backCoreTag": "STARSHIP CORE // HVD-01",
+        "replaySpinAria": "Spin starship portrait screen"
+      },
+      "eyebrow": "HOANG VAN DIEU · AI & BACKEND ENGINEER @ WEUPBOOK",
+      "titleOutline": "ARCHITECT",
+      "titleSolid": "AI",
+      "titleLine2": "SYSTEMS",
+      "subtitle": "At **WeUpBook**, I architect and ship production **AI Agents**, **RAG pipelines**, and **scalable Python microservices** — bridging clean backend engineering with modern LLM intelligence.",
+      "ctaPrimary": "Explore Systems",
+      "ctaPrimaryTarget": "#solutions",
+      "ctaSecondary": "Download CV (PDF)"
+    },
+    "manifesto": {
+      "ariaLabel": "Production Python Microservices, Multi-Agent Orchestration, and High-Speed Vector RAG cutting LLM cost by over 90% and keeping inference latency under 2 seconds.",
+      "vfLeft": "RUST-WASM // 01 MANIFESTO",
+      "vfBadges": ["WASM32 SPRING", "GLSL DISPERSION", "60FPS INSTANCED"],
+      "vfRight": "ANAMORPHIC 2.39:1",
+      "interactiveHint": "MOVE CURSOR FOR 3D LENS · CLICK FOR SHOCKWAVE",
+      "shockBtn": "⚡ SHOCKWAVE",
+      "replayBtn": "↻ REPLAY",
+      "row1Solid": "PYTHON MICROSERVICES",
+      "row1Op": "×",
+      "row1Outline": "MULTI-AGENT",
+      "row2Tag": "+",
+      "row2Solid": "HIGH-SPEED VECTOR RAG",
+      "kpiGoldVal": ">90%",
+      "kpiGoldTitle": "LLM API COST",
+      "kpiGoldSub": "CACHE-FIRST REDUCTION",
+      "kpiCyanVal": "<2.0s",
+      "kpiCyanTitle": "INFERENCE LATENCY",
+      "kpiCyanSub": "PRODUCTION P99 SLA",
+      "statement": "APPLYING PRODUCTION PYTHON MICROSERVICES, MULTI-AGENT ORCHESTRATION, AND HIGH-SPEED VECTOR RAG TO CUT LLM COST BY >90% AND KEEP INFERENCE LATENCY UNDER 2 SECONDS."
+    },
+    "about": {
+      "eyebrow": "01 / ABOUT — HVD®",
+      "titleOutline": "AI",
+      "titleSolid": "ENGINEER",
+      "subtitle": "Information Technology graduate from **PTIT (2020–2025)**, currently AI Engineer at **WeUpBook** following production engineering roles at **NewWave Solutions JSC** and **Bamboo Viet Technology JSC**.",
+      "metrics": [
+        { "prefix": "Production AI & Backend Projects", "value": "13+ Systems" },
+        { "prefix": "Multi-Agent & RAG Platforms", "value": "7+ Platforms" },
+        { "prefix": "Hackathon & MVP Honors", "value": "5+ Awards" },
+        { "prefix": "Engineering & Research", "value": "4+ Years" }
+      ],
+      "aiStack": ["Claude", "ChatGPT", "Gemini", "Cursor", "LangGraph", "Google ADK", "CopilotKit", "FastAPI", "Django", "Milvus", "Qdrant", "Docker"]
+    },
+    "architecture": {
+      "eyebrow": "02 / TECHNICAL ARCHITECTURE & SERVICES",
+      "marqueeLabel": "Area of expertise",
+      "pillars": [
+        {
+          "code": "01 / LLMS & MULTI-AGENT",
+          "title": "Multi-Agent & RAG Systems",
+          "stack": "LangGraph · LangChain · Google ADK · CopilotKit · LlamaIndex · Docling · MinerU · Crawl4AI",
+          "desc": "Designing autonomous AI agents, interactive CopilotKit UIs (AG-UI/A2UI), and grounded semantic retrieval."
+        },
+        {
+          "code": "02 / LANGUAGES & BACKEND",
+          "title": "Python Backend Microservices",
+          "stack": "Python · C/C++ · JavaScript · FastAPI · Django · Flask · Flet · PyQt6",
+          "desc": "Building high-throughput RESTful & token-streaming APIs with clean modular boundaries for production loads."
+        },
+        {
+          "code": "03 / DATA, VECTOR & QUEUES",
+          "title": "Vector DBs & Async Pipelines",
+          "stack": "PostgreSQL · MySQL · Milvus · Qdrant · Faiss · Redis · RabbitMQ · Kafka · MinIO · Celery",
+          "desc": "High-speed vector indexing, distributed message queues, and semantic caching that cuts >90% API costs."
+        },
+        {
+          "code": "04 / AI/ML, DEVOPS & CLOUD",
+          "title": "LLM Optimization & Cloud Ops",
+          "stack": "PyTorch · TensorFlow · YOLO · Hugging Face · Docker · AWS · Google Cloud · Grafana · Prometheus",
+          "desc": "Containerized Docker deployments, real-time observability, and edge-to-cloud AI inference."
+        }
+      ]
+    },
+    "works": {
+      "eyebrow": "03 / SELECTED SYSTEMS (2022—2026)",
+      "titleSolid": "SELECTED",
+      "titleOutline": "SYSTEMS",
+      "subtitle": "Production-grade **AI & Backend architectures** spanning **Multi-Agent orchestration (LangGraph, Google ADK)**, **Agentic RAG**, and **Computer Vision & IoT**. Select any system to inspect full architecture & live links.",
+      "orbitHint": "DRAG TO ORBIT · CLICK TO INSPECT",
+      "initialVisibleCount": 6,
+      "filters": [
+        { "id": "all", "label": "All Systems" },
+        { "id": "agent", "label": "Multi-Agent & LLM" },
+        { "id": "rag", "label": "RAG & Knowledge" },
+        { "id": "backend", "label": "Backend, Vision & IoT" }
+      ],
+      "items": [
+        {
+          "id": "agent-marketing",
+          "group": "agent",
+          "en": "MULTI-AGENT / ADS",
+          "title": "Agent Marketing",
+          "category": "LangGraph · FastAPI · Next.js · CopilotKit · Milvus",
+          "role": "AI Engineer @ WeUpBook",
+          "badge": "MULTI-AGENT / ADS",
+          "link": "https://agent-mkt.weupbook.com",
+          "ctaLabel": "OPEN AGENT MARKETING ↗",
+          "metrics": "Automated creative generation & multi-account FB/IG Ads publishing",
+          "description": "Multi-agent platform orchestrating specialized agents to generate ad copy & visuals, score content against internal knowledge bases, and auto-publish across multiple Facebook/Instagram Ads accounts.",
+          "highlights": [
+            "Orchestrates specialized sub-agents for ad copywriting, visual generation, and automated RAG-grounded quality scoring.",
+            "Integrates real-time human-in-the-loop CopilotKit UI with asynchronous RabbitMQ multi-account publishing.",
+            "Containerized microservices built on FastAPI, Next.js, Milvus, and Docker."
+          ],
+          "stack": ["LangGraph", "FastAPI", "Next.js", "CopilotKit", "Milvus", "RabbitMQ", "Docker"]
+        },
+        {
+          "id": "notebook-service",
+          "group": "rag",
+          "en": "AI STUDIO / EBOOK",
+          "title": "Notebook Service",
+          "category": "LangGraph · FastAPI · Qdrant · CopilotKit · Redis",
+          "role": "AI Engineer @ WeUpBook",
+          "badge": "-90% COST · <2S LATENCY",
+          "link": "https://weupbook.vn/vn/reader/ebook-12-nguyen-tac-nhin-nguoi-doc-vi-nguoi-thau-hieu-bat-ky-ai-de-nam-quyen-kiem-soat-ebk-000067/studio",
+          "ctaLabel": "LAUNCH AI STUDIO ↗",
+          "metrics": ">90% LLM API cost reduction · <2s response latency",
+          "description": "AI book companion delivering chapter summaries, hierarchical mind-maps, and contextual post-purchase Q&A; cut LLM API spend by over 90% and kept latency below 2 seconds via cache-first routing.",
+          "highlights": [
+            "Generates structured book syntheses, interactive hierarchical mind-maps, and chapter-grounded Q&A.",
+            "Cache-first & semantic caching across Redis + Qdrant slashes LLM token costs by >90% with <2s latency.",
+            "Embedded directly inside the live WeUpBook Studio e-reader."
+          ],
+          "stack": ["LangGraph", "FastAPI", "Qdrant", "CopilotKit", "Redis", "RabbitMQ", "PostgreSQL"]
+        },
+        {
+          "id": "multi-agent-platform",
+          "group": "agent",
+          "en": "ORCHESTRATOR / CLOUD",
+          "title": "Multi Agent Platform",
+          "category": "Google ADK · LangChain · FastAPI · Milvus · RabbitMQ",
+          "role": "AI Architect",
+          "badge": "ORCHESTRATOR / CLOUD",
+          "link": "https://agentsplatform.cloud/",
+          "ctaLabel": "OPEN AGENTS PLATFORM ↗",
+          "metrics": "Distributed Root Orchestrator routing domain sub-agents",
+          "description": "Distributed multi-agent system featuring a Root Orchestrator decomposing complex requests across specialized sub-agents (Web Search, GitLab, Redmine, HR, Data Analyst) backed by Milvus RAG.",
+          "highlights": [
+            "Root Orchestrator dynamically delegates tasks across Web Search, GitLab, Redmine, HR, and Data Analyst agents.",
+            "Engineered on Google ADK, LangChain, and FastAPI with MinIO object storage and Milvus vector search."
+          ],
+          "stack": ["Google ADK", "LangChain", "FastAPI", "Milvus", "RabbitMQ", "Redis", "MinIO"]
+        },
+        {
+          "id": "assistant-chatbot",
+          "group": "agent",
+          "en": "A2UI / COMMERCE AI",
+          "title": "Assistant Chatbot",
+          "category": "LangGraph · A2UI · AG-UI · FastAPI · Milvus",
+          "role": "AI Engineer",
+          "badge": "A2UI / COMMERCE AI",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "VIEW ON GITHUB ↗",
+          "metrics": "Interactive Agent-to-User (A2UI) commerce widgets inside chat",
+          "description": "Agent-to-User (A2UI) conversational storefront combining LangGraph and CopilotKit to render interactive product cards, comparison grids, and live carts directly inside chat with LLM intent routing.",
+          "highlights": [
+            "Streams rich interactive product cards, comparison grids, and cart actions inline via A2UI / AG-UI protocols.",
+            "LLM intent-filtering nodes in LangGraph backed by Milvus, Redis, and PostgreSQL."
+          ],
+          "stack": ["LangGraph", "A2UI", "AG-UI", "FastAPI", "Milvus", "Redis", "PostgreSQL"]
+        },
+        {
+          "id": "inhouse-chatbot-mvp",
+          "group": "rag",
+          "en": "AGENTIC RAG / MVP",
+          "title": "Inhouse Chatbot (MVP)",
+          "category": "Django · FastAPI · Milvus · MinIO · Gemini API",
+          "role": "Lead AI & Backend Developer",
+          "badge": "AGENTIC RAG / MVP",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "VIEW ON GITHUB ↗",
+          "metrics": "Multilingual enterprise Q&A with source citations & streaming",
+          "description": "Agentic RAG platform enabling multilingual enterprise document search and Q&A with inline source citations, semantic query routing, and low-latency token streaming.",
+          "highlights": [
+            "Semantic routing and verifiable document citations across multilingual enterprise repositories.",
+            "Real-time token streaming powered by Django, FastAPI, Milvus, MinIO, and Gemini API."
+          ],
+          "stack": ["Django", "FastAPI", "Milvus", "MinIO", "LangChain", "Gemini API", "Docker"]
+        },
+        {
+          "id": "nvidia-rag",
+          "group": "rag",
+          "en": "KNOWLEDGE / RAG",
+          "title": "Nvidia RAG",
+          "category": "FastAPI · Milvus · Ollama · Hugging Face · LangChain",
+          "role": "AI & Backend Developer @ NewWave",
+          "badge": "NVIDIA AI BLUEPRINT",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "VIEW ON GITHUB ↗",
+          "metrics": "Cross-department knowledge engine modeled on NVIDIA AI Blueprints",
+          "description": "Company-wide internal knowledge management system re-architected around NVIDIA AI Blueprints (RAG) for high-recall cross-department retrieval at scale.",
+          "highlights": [
+            "Modeled on NVIDIA AI Blueprints (RAG) for scalable enterprise-wide document governance.",
+            "Combines local inference via Ollama / Hugging Face with Milvus, Redis, and MinIO."
+          ],
+          "stack": ["FastAPI", "Milvus", "Ollama", "Hugging Face", "LangChain", "Redis", "MinIO"]
+        },
+        {
+          "id": "embed-chatbot",
+          "group": "rag",
+          "en": "SAAS WIDGET / RAG",
+          "title": "Embed ChatBot",
+          "category": "FastAPI · LangGraph · Crawl4AI · Milvus · RabbitMQ",
+          "role": "AI Engineer",
+          "badge": "SAAS WIDGET / RAG",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "VIEW ON GITHUB ↗",
+          "metrics": "Automated web ingestion (Crawl4AI) & AI Lead Scoring",
+          "description": "Microservices SaaS platform enabling businesses to embed custom AI chatbots on any website with automated Crawl4AI web scraping, document ingestion, and autonomous lead scoring.",
+          "highlights": [
+            "Automated domain crawling and markdown sanitization via Crawl4AI for zero-touch knowledge base creation.",
+            "Autonomous prospect qualification and Lead Scoring workflows orchestrated with LangGraph."
+          ],
+          "stack": ["FastAPI", "LangGraph", "Crawl4AI", "Milvus", "RabbitMQ", "Redis", "Docker"]
+        },
+        {
+          "id": "ai-hledu-service",
+          "group": "agent",
+          "en": "EDTECH / SPEECH AI",
+          "title": "AI Hledu Service",
+          "category": "Google ADK · FastAPI · SupperSpeech · MySQL",
+          "role": "AI Engineer",
+          "badge": "EDTECH / SPEECH AI",
+          "link": "https://hleducation.edu.vn/",
+          "ctaLabel": "OPEN HLEDUCATION ↗",
+          "metrics": "Automated IELTS Writing & Speaking band scoring",
+          "description": "Automated AI assessment engine grading IELTS Writing & Speaking against international rubric criteria, returning instant estimated band scores and actionable feedback.",
+          "highlights": [
+            "Evaluates pronunciation, fluency (SupperSpeech), lexical resource, and essay coherence against official IELTS rubrics.",
+            "Delivers instant band breakdowns and sentence-level corrections via FastAPI & Google ADK."
+          ],
+          "stack": ["Google ADK", "FastAPI", "SupperSpeech", "MySQL"]
+        },
+        {
+          "id": "mia-home",
+          "group": "backend",
+          "en": "VISION / SMART IOT",
+          "title": "Mia Home",
+          "category": "YOLO · FastAPI · Eclipse MQTT · Home Assistant",
+          "role": "Computer Vision & IoT Engineer",
+          "badge": "VISION / SMART IOT",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "VIEW ON GITHUB ↗",
+          "metrics": "Real-time night-vision intrusion detection with YOLO",
+          "description": "Smart home security platform applying Computer Vision (YOLO) to detect nighttime intrusions on live video streams, dispatching instant alerts and triggering sirens/lights via Home Assistant.",
+          "highlights": [
+            "Processes live RTSP camera feeds with YOLO for high-accuracy low-light human intrusion detection.",
+            "Bridges Eclipse MQTT and Home Assistant to automate sirens, floodlights, and mobile alerts."
+          ],
+          "stack": ["YOLO", "FastAPI", "Eclipse MQTT", "Home Assistant"]
+        },
+        {
+          "id": "career-log",
+          "group": "backend",
+          "en": "HR TECH / AI CV",
+          "title": "Career Log",
+          "category": "Django · FastAPI · Next.js · PostgreSQL · Gemini API",
+          "role": "Full-stack & AI Developer",
+          "badge": "HR TECH / AI CV",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "VIEW ON GITHUB ↗",
+          "metrics": "AI-powered resume layout & JD keyword optimization",
+          "description": "Smart candidate portfolio builder integrating Gemini AI to analyze resume structure & keyword alignment, paired with an automated reward-points redemption backend.",
+          "highlights": [
+            "Integrates Gemini API for JD-match scoring, keyword suggestions, and CV layout diagnostics.",
+            "Dual Django + FastAPI backend serving a Next.js frontend and PostgreSQL database."
+          ],
+          "stack": ["Django", "FastAPI", "Next.js", "PostgreSQL", "Gemini API", "Docker"]
+        },
+        {
+          "id": "reservation-convert",
+          "group": "backend",
+          "en": "HEALTHTECH / ETL",
+          "title": "Reservation Convert Service",
+          "category": "Django · Redis · MySQL · Docker",
+          "role": "Backend Developer",
+          "badge": "HEALTHTECH / ETL",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "VIEW ON GITHUB ↗",
+          "metrics": "High-throughput multi-source medical record normalization",
+          "description": "Data transformation service normalizing heterogeneous medical booking records into a unified relational schema with high-speed batch processing.",
+          "highlights": [
+            "Batch ETL pipeline mapping multi-clinic reservation formats into a validated canonical schema.",
+            "Optimized throughput with Django, Redis caching, and MySQL containerized via Docker."
+          ],
+          "stack": ["Django", "Redis", "MySQL", "Docker"]
+        },
+        {
+          "id": "yamaha-car-lighting",
+          "group": "backend",
+          "en": "HARDWARE / LED OSC",
+          "title": "Yamaha Car Lighting System",
+          "category": "Python · Flet · OSC Protocol",
+          "role": "Embedded & Python Developer",
+          "badge": "HARDWARE / LED OSC",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "VIEW ON GITHUB ↗",
+          "metrics": "Precision automotive LED control over OSC protocol",
+          "description": "Python automotive LED controller enabling fine-grained lighting choreography tuning and low-latency hardware signal transmission via Open Sound Control (OSC).",
+          "highlights": [
+            "Interactive Flet desktop UI for real-time lighting curve and effect authoring.",
+            "Ultra-low-latency hardware actuation over Python Open Sound Control (OSC)."
+          ],
+          "stack": ["Python", "Flet", "OSC Protocol"]
+        },
+        {
+          "id": "yamaha-led-simulator",
+          "group": "backend",
+          "en": "SIMULATOR / PYQT6",
+          "title": "Yamaha Car LED Simulator",
+          "category": "Python · PyQt6 · Real-time Simulation",
+          "role": "Python Systems Developer",
+          "badge": "SIMULATOR / PYQT6",
+          "link": "https://github.com/CoderFake",
+          "ctaLabel": "VIEW ON GITHUB ↗",
+          "metrics": "Real-time PyQt6 virtualizer for Yamaha automotive LED arrays",
+          "description": "Visual hardware simulator ingesting live OSC streams to render Yamaha vehicle LED states in real time with customizable signal-mapping profiles.",
+          "highlights": [
+            "Ingests live OSC packets and renders per-zone automotive LED states at 60fps in PyQt6.",
+            "Enables engineers to validate complex lighting sequences without physical vehicle hardware."
+          ],
+          "stack": ["Python", "PyQt6", "Real-time Simulation"]
+        }
+      ]
+    },
+    "experience": {
+      "eyebrow": "04 / CAREER & HONORS",
+      "titleSolid": "CAREER &",
+      "titleOutline": "CREDENTIALS",
+      "subtitle": "Three engineering chapters across **WeUpBook**, **NewWave Solutions JSC**, and **Bamboo Viet Technology JSC**, backed by a B.Eng in IT at **PTIT (2020–2025)** and **05 Hackathon & MVP honors**.",
+      "deckUi": { "railLabel": "SQUARE HOVER-DECK // 04 CHAPTERS", "stepLabel": "CHAPTER", "nextLabel": "NEXT", "prevAria": "Previous career chapter", "nextAria": "Next career chapter", "eduShortTag": "PTIT", "academicRoleTag": "ACADEMIC FOUNDATION", "eduFocusTag": "PYTHON · AI · BACKEND ARCHITECTURE" },
+      "items": [
+        {
+          "period": "2026 — PRESENT",
+          "role": "AI Engineer",
+          "company": "WeUpBook",
+          "project": "MULTI-AGENT PLATFORM · NOTEBOOK AI STUDIO · A2UI COMMERCE",
+          "summary": "Architecting and operating production AI systems (FastAPI, LangGraph, Google ADK, Milvus, Qdrant); reduced LLM API spend by >90% while keeping latency under 2 seconds."
+        },
+        {
+          "period": "2024 — 2026",
+          "role": "Backend Developer & AI Engineer",
+          "company": "NewWave Solutions JSC",
+          "project": "ENTERPRISE MICROSERVICES (JP MARKET) · NVIDIA RAG · AGENTIC MVP",
+          "summary": "Delivered Python backends (Django, FastAPI) for Japanese enterprise clients; integrated PostgreSQL, Redis, RabbitMQ, MinIO, and Docker while leading internal Agentic RAG initiatives."
+        },
+        {
+          "period": "2022 — 2023",
+          "role": "Embedded & Computer Vision Engineer",
+          "company": "Bamboo Viet Technology JSC",
+          "project": "INDUSTRIAL IOT · EDGE COMPUTER VISION · SMART HARDWARE",
+          "summary": "Developed C/C++ and Python firmware for industrial IoT devices (MQTT/Serial) and optimized real-time edge computer vision pipelines with OpenCV & Deep Learning."
+        }
+      ]
+    },
+    "credentials": {
+      "vaultUi": { "vaultTag": "HOLOGRAPHIC TROPHY VAULT // 05", "serialPrefix": "SERIAL", "verifiedStamp": "VERIFIED CREDENTIAL", "inspectHint": "SELECT SLOT TO INSPECT" },
+      "education": {
+        "period": "PTIT · 2020 — 2025",
+        "school": "Posts and Telecommunications Institute of Technology (PTIT)",
+        "degree": "B.Eng in Information Technology · 2020–2025",
+        "detail": "Focused on Python, Artificial Intelligence (AI) & Scalable Backend Architecture"
+      },
+      "awards": [
+        { "year": "2026", "title": "First Prize — AI-First Hackathon", "issuer": "NewWave Solutions JSC", "badge": "FIRST PRIZE · CHAMPION", "serial": "NW-AIFIRST-2026-01" },
+        { "year": "2025–2026", "title": "First Prize — AI Agentic Hackathon", "issuer": "NewWave Solutions JSC", "badge": "FIRST PRIZE · AGENTIC AI", "serial": "NW-AGENTIC-2025-01" },
+        { "year": "11 / 2025", "title": "MVP of the Month", "issuer": "NewWave Solutions JSC", "badge": "MOST VALUABLE PLAYER", "serial": "NW-MVP-2025-11" },
+        { "year": "2024–2025", "title": "Rookie of the Year Award", "issuer": "NewWave Member of the Year", "badge": "ROOKIE OF THE YEAR", "serial": "NW-MOTY-2024-RK" },
+        { "year": "2023–2024", "title": "Third Prize — VNU AI Hackathon", "issuer": "Vietnam National University, Hanoi (VNU)", "badge": "THIRD PRIZE · NATIONAL", "serial": "VNU-AIHACK-2024-03" }
+      ]
+    },
+    "contact": {
+      "kicker": "06 // WORK WITH ME — DIRECT UPLINK",
+      "cvLabel": "Download CV (PDF)",
+      "copyEmailLabel": "Copy Email",
+      "copiedEmailLabel": "Copied!",
+      "footerLocationTitle": "Location",
+      "footerLocationName": "Hoang Van Dieu (HOANGDIEUIT)",
+      "footerDirectTitle": "Direct",
+      "footerSocialTitle": "Ecosystem",
+      "socials": [
+        { "name": "GitHub", "url": "https://github.com/CoderFake" },
+        { "name": "LinkedIn", "url": "https://linkedin.com/in/hoangdieu22022002" },
+        { "name": "Website", "url": "https://hoangdieuit.io.vn" }
+      ],
+      "copyright": "© 2026 Hoang Van Dieu · Real-Time WebGL 3D Particle Portfolio"
+    }
+  }
+}

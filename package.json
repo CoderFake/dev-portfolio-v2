@@ -1,0 +1,24 @@
+{
+  "name": "dev-portfolio-v2",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:wasm": "cd rust-core && cargo build --target wasm32-unknown-unknown --release && mkdir -p ../public/wasm && cp target/wasm32-unknown-unknown/release/portfolio_compute_core.wasm ../public/wasm/portfolio_compute_core.wasm",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "lenis": "^1.2.3",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.2.0"
+  }
+}

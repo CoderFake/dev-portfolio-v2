@@ -1,0 +1,265 @@
+/* ============================================================================
+   SCENE 01 — RUST-WASM + WEBGL 3D LENS ZOOM-OUT MANIFESTO STAGE
+   Zero CSS perspective / preserve-3d (100% WebGL Instanced Typography)
+   ============================================================================ */
+
+.manifesto-section {
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+}
+
+.manifesto-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 62% 54% at 50% 50%,
+    rgba(3, 7, 16, 0.68) 0%,
+    rgba(3, 7, 16, 0.38) 56%,
+    rgba(3, 7, 16, 0) 100%
+  );
+}
+
+.mf-webgl-host {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.mf-webgl-host canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.mf-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  max-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.manifesto-stage-frame {
+  position: relative;
+  width: min(1240px, 94vw);
+  height: min(600px, 70dvh);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(12px, 1.8vh, 20px) clamp(14px, 2.2vw, 28px);
+  pointer-events: none;
+}
+
+.mf-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Precision CinemaScope Corner Brackets */
+.mf-vf-corner {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  pointer-events: none;
+  opacity: 0.86;
+}
+
+.mf-vf-corner.is-tl {
+  top: 0;
+  left: 0;
+  border-top: 1.5px solid rgba(139, 226, 255, 0.72);
+  border-left: 1.5px solid rgba(139, 226, 255, 0.72);
+}
+
+.mf-vf-corner.is-tr {
+  top: 0;
+  right: 0;
+  border-top: 1.5px solid rgba(255, 184, 92, 0.72);
+  border-right: 1.5px solid rgba(255, 184, 92, 0.72);
+}
+
+.mf-vf-corner.is-bl {
+  bottom: 0;
+  left: 0;
+  border-bottom: 1.5px solid rgba(255, 184, 92, 0.72);
+  border-left: 1.5px solid rgba(255, 184, 92, 0.72);
+}
+
+.mf-vf-corner.is-br {
+  bottom: 0;
+  right: 0;
+  border-bottom: 1.5px solid rgba(139, 226, 255, 0.72);
+  border-right: 1.5px solid rgba(139, 226, 255, 0.72);
+}
+
+/* Top Telemetry Rail */
+.mf-vf-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(218, 232, 252, 0.72);
+}
+
+.mf-vf-rec {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffc26b;
+  font-weight: 600;
+}
+
+.mf-rec-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ff9f2e;
+  box-shadow: 0 0 10px rgba(255, 159, 46, 0.9);
+  animation: mfPulseDot 1.8s ease-in-out infinite;
+}
+
+@keyframes mfPulseDot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.8); }
+}
+
+.mf-vf-ruler {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mf-vf-badge {
+  padding: 3px 8px;
+  border-radius: 4px;
+  border: 1px solid rgba(139, 226, 255, 0.16);
+  background: rgba(7, 14, 28, 0.52);
+  color: rgba(188, 210, 238, 0.52);
+  transition: color 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.mf-vf-badge.is-active {
+  color: #9ce8ff;
+  border-color: rgba(139, 226, 255, 0.52);
+  box-shadow: 0 0 14px rgba(102, 208, 255, 0.18);
+}
+
+.mf-vf-tick {
+  width: 12px;
+  height: 1px;
+  background: rgba(139, 226, 255, 0.22);
+}
+
+.mf-vf-scope {
+  color: rgba(176, 198, 226, 0.62);
+}
+
+/* Bottom Interactive Telemetry & Action Controls */
+.mf-vf-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  pointer-events: auto;
+}
+
+.mf-interactive-hint {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(178, 202, 232, 0.58);
+}
+
+.mf-action-cluster {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mf-shock-pill,
+.mf-replay-pill {
+  appearance: none;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.mf-shock-pill {
+  color: #9de8ff;
+  background: rgba(8, 22, 42, 0.72);
+  border: 1px solid rgba(130, 224, 255, 0.42);
+}
+
+.mf-shock-pill:hover {
+  transform: translateY(-1px);
+  border-color: rgba(130, 224, 255, 0.85);
+  box-shadow: 0 0 16px rgba(102, 212, 255, 0.28);
+}
+
+.mf-replay-pill {
+  color: #ffc875;
+  background: rgba(24, 16, 8, 0.72);
+  border: 1px solid rgba(255, 184, 92, 0.42);
+}
+
+.mf-replay-pill:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 198, 112, 0.88);
+  box-shadow: 0 0 16px rgba(255, 178, 78, 0.26);
+}
+
+@media (max-width: 900px) {
+  .mf-vf-ruler,
+  .mf-vf-scope {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .manifesto-stage-frame {
+    width: 92vw;
+    height: min(560px, 68dvh);
+    padding: 10px 12px;
+  }
+
+  .mf-vf-bottom {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .mf-interactive-hint {
+    font-size: 9px;
+    letter-spacing: 0.1em;
+    text-align: center;
+  }
+}

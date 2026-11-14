@@ -1,0 +1,373 @@
+/* ==========================================================================
+   7 DISTINCT KIRO / AE TEXT-EFFECT-AGENCY TYPOGRAPHY TRANSITION ENGINES
+   Zero pre-visible static elements; zero vertical layout expansion (100dvh safe)
+   ========================================================================== */
+
+/* 0. Initial Hidden States (Zero Pre-Visible Static Elements Before Cue) */
+.tx-block-word,
+.tx-slice-half,
+.tx-cipher-cell,
+.tx-morph-char,
+.tx-flip-char,
+.tx-scan-word,
+.tx-echo-main,
+.tx-col-text {
+  opacity: 0;
+}
+
+.km-heading,
+.manifesto-statement,
+.tx-echo-stage {
+  cursor: pointer;
+}
+
+/* 1. FX 01 — SHUTTER BLOCK WIPE + KERNING SLAM (Scene 00) */
+.tx-block-wrap {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding: 0.28em 0.12em 0.2em;
+  margin: -0.28em -0.12em -0.2em;
+}
+
+.tx-block-word {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  will-change: transform, opacity, filter, letter-spacing;
+}
+
+.tx-block-curtain {
+  position: absolute;
+  inset: 0.07em 0.02em;
+  z-index: 3;
+  pointer-events: none;
+  transform: scaleX(0);
+  transform-origin: left center;
+  border-radius: 2px;
+  will-change: transform;
+}
+
+.tx-block-curtain.is-blue {
+  background: linear-gradient(90deg, #1f42e0 0%, #4895ef 100%);
+  box-shadow: 0 0 22px rgba(64, 137, 221, 0.65);
+}
+
+.tx-block-curtain.is-gold {
+  background: linear-gradient(90deg, #f48c18 0%, #ffc46b 100%);
+  box-shadow: 0 0 22px rgba(244, 140, 24, 0.65);
+}
+
+/* 2. FX 02 — HOLOGRAPHIC SCAN-SWEEP + PIXEL-STRETCH (Scene 01) */
+.tx-scan-word {
+  position: relative;
+  display: inline-block;
+  vertical-align: bottom;
+  transform-origin: center center;
+  will-change: transform, opacity, filter;
+}
+
+.tx-scan-dim {
+  display: inline-block;
+  color: rgba(140, 174, 230, 0.16);
+  -webkit-text-stroke: 1px rgba(104, 172, 255, 0.54);
+}
+
+.tx-scan-lit {
+  position: absolute;
+  inset: 0;
+  color: #ffffff;
+  -webkit-text-stroke: 0px transparent;
+  clip-path: inset(0 100% 0 0);
+  text-shadow: 0 0 26px rgba(64, 137, 221, 0.45);
+  pointer-events: none;
+  will-change: clip-path;
+}
+
+/* 3. FX 03 — KIRO "DISORDER" 50/50 SPLIT-SLICE COUNTER-SHEAR (Scene 02) */
+.tx-slice-wrap {
+  position: relative;
+  display: inline-block;
+  vertical-align: bottom;
+}
+
+.tx-slice-sizer {
+  display: inline-block;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.tx-slice-half {
+  position: absolute;
+  inset: 0;
+  white-space: nowrap;
+  pointer-events: none;
+  will-change: transform, opacity, filter;
+}
+
+.tx-slice-top {
+  clip-path: inset(-34% -26% 49.4% -26%);
+}
+
+.tx-slice-bot {
+  clip-path: inset(49.4% -26% -26% -26%);
+}
+
+.tx-slice-laser {
+  position: absolute;
+  left: -5%;
+  right: -5%;
+  top: 50%;
+  height: 2.5px;
+  z-index: 4;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(38, 72, 230, 0) 0%,
+    #3d8bfd 22%,
+    #ffffff 50%,
+    #f48c18 78%,
+    rgba(244, 140, 24, 0) 100%
+  );
+  box-shadow: 0 0 16px rgba(64, 137, 221, 0.9);
+  transform: scaleX(0);
+  transform-origin: center center;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+/* 4. FX 04 — CYBER CIPHER MATRIX CELL SCRAMBLE-TO-LOCK (Scene 03) */
+.tx-cipher-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.tx-cipher-cell {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: bottom;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  will-change: transform, opacity, filter;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.tx-cipher-cell.is-scrambling {
+  border-color: rgba(244, 140, 24, 0.72);
+  background: rgba(38, 72, 230, 0.24);
+  box-shadow: 0 0 14px rgba(38, 72, 230, 0.4);
+}
+
+.tx-cipher-sizer {
+  display: inline-block;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.tx-cipher-char {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.tx-cipher-cell.is-scrambling .tx-cipher-char {
+  color: #ffd599;
+  -webkit-text-stroke: 0px transparent;
+  text-shadow: -2px 0 rgba(255, 46, 84, 0.85), 2px 0 rgba(0, 238, 255, 0.85);
+}
+
+/* 5. FX 05 — TRIPLE WIREFRAME ECHO STACK SLAM + PILLAR SHUTTER (Scene 04) */
+.tx-echo-stage {
+  position: relative;
+  width: 100%;
+}
+
+.tx-echo-main {
+  position: relative;
+  z-index: 2;
+  will-change: transform, opacity, filter;
+}
+
+.tx-echo-ghost {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: clamp(14px, 2.4vh, 28px);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  overflow: hidden;
+  pointer-events: none;
+  font-family: "Oswald", sans-serif;
+  font-size: clamp(36px, min(5.8vw, 8.2vh), 88px);
+  font-weight: 600;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: transparent;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.tx-echo-ghost.echo-top {
+  -webkit-text-stroke: 1.5px rgba(64, 137, 221, 0.88);
+  text-shadow: 0 0 24px rgba(64, 137, 221, 0.48);
+}
+
+.tx-echo-ghost.echo-bot {
+  -webkit-text-stroke: 1.5px rgba(244, 140, 24, 0.88);
+  text-shadow: 0 0 24px rgba(244, 140, 24, 0.48);
+}
+
+.tx-col-wipe {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.tx-col-text {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.tx-col-curtain {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(90deg, #2648e6, #f48c18);
+  transform: scaleX(0);
+  transform-origin: left center;
+  will-change: transform;
+}
+
+/* 6. FX 06 — DIAMOND-SHARD POLYGON MORPH + ELASTIC GLYPH STRETCH (Scene 05) */
+.tx-morph-word {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+  padding: 0.08em 0.05em;
+  margin: -0.08em -0.05em;
+  will-change: clip-path, transform;
+}
+
+.tx-morph-char {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  transform-origin: 50% 78%;
+  will-change: transform, opacity;
+}
+
+.tx-morph-prism {
+  position: absolute;
+  inset: 0.06em -0.04em;
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, clip-path, opacity;
+}
+
+.tx-morph-prism.is-cyan {
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.85), rgba(255, 255, 255, 0.92), rgba(244, 140, 24, 0.78));
+  box-shadow: 0 0 22px rgba(56, 189, 248, 0.65);
+}
+
+.tx-morph-prism.is-gold {
+  background: linear-gradient(90deg, rgba(244, 140, 24, 0.9), rgba(255, 240, 194, 0.95), rgba(56, 189, 248, 0.72));
+  box-shadow: 0 0 22px rgba(244, 140, 24, 0.68);
+}
+
+.tx-flip-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.tx-flip-stage {
+  display: inline-block;
+  perspective: 800px;
+  transform-style: preserve-3d;
+}
+
+.tx-flip-char {
+  display: inline-block;
+  backface-visibility: hidden;
+  transform-origin: 50% 50% -18px;
+  will-change: transform, opacity, filter;
+}
+
+/* 7. FX 07 — ZIPPER INTERLOCK + ANAMORPHIC OPTICAL FLARE (Scene 06) */
+.contact-giant-email {
+  position: relative;
+}
+
+.tx-anamorphic-flare {
+  position: absolute;
+  left: -4%;
+  right: -4%;
+  top: 52%;
+  height: 3px;
+  z-index: 4;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(38, 72, 230, 0.9) 24%,
+    #ffffff 50%,
+    rgba(244, 140, 24, 0.92) 76%,
+    transparent 100%
+  );
+  box-shadow: 0 0 28px 5px rgba(64, 137, 221, 0.78),
+    0 0 12px 2px rgba(255, 255, 255, 0.85);
+  transform: scaleX(0);
+  transform-origin: center center;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+/* 8. Subtitle Keyword Cyber-Editorial Highlight */
+.km-kw-pill {
+  padding: 0;
+  border: 0;
+  font-weight: 600;
+  color: #ffffff;
+  background-image: linear-gradient(
+    90deg,
+    rgba(244, 140, 24, 0.86),
+    rgba(86, 180, 255, 0.86)
+  );
+  background-repeat: no-repeat;
+  background-size: 100% 1.5px;
+  background-position: 0 100%;
+}
+
+/* 9. Accessibility: Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .tx-block-word,
+  .tx-slice-half,
+  .tx-cipher-cell,
+  .tx-morph-word,
+  .tx-morph-char,
+  .tx-flip-char,
+  .tx-scan-word,
+  .tx-echo-main,
+  .tx-col-text {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    filter: none !important;
+  }
+
+  .tx-scan-lit {
+    clip-path: inset(0 0% 0 0) !important;
+  }
+}

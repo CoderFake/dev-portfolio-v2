@@ -1,0 +1,126 @@
+/* ==========================================================================
+   THREE.JS WEBGL 2.25-TURN 3D HELICAL SPIRAL RIBBON
+   Scene 03 (Selected Systems):
+   - Staggered TRIONN-style 2-line centerpiece ("SELECTED" / "SYSTEMS")
+   - Vertex-curved 3D corkscrew ribbon winding 2.25 full turns across stage
+   ========================================================================== */
+
+.solutions-ribbon-section {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  justify-content: flex-start;
+  padding-top: clamp(64px, 8vh, 84px);
+  padding-bottom: clamp(44px, 5.4vh, 56px);
+}
+
+.trionn-stage-shell {
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+/* 1. Compact Top Telemetry Filter & Spiral Stepper Bar (z-index: 12) */
+.trionn-top-bar {
+  position: relative;
+  z-index: 12;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  pointer-events: auto;
+}
+
+.trionn-orbit-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.trionn-orbit-hint {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: rgba(255, 255, 255, 0.56);
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .trionn-orbit-hint {
+    display: none;
+  }
+}
+
+/* 2. Staggered 2-Line Centerpiece Framed by the 3D Spiral Coils */
+.trionn-centerpiece {
+  position: relative;
+  z-index: 3;
+  margin-top: clamp(4px, 1.2vh, 14px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  pointer-events: none;
+}
+
+.trionn-title-line {
+  line-height: 0.92;
+  pointer-events: auto;
+}
+
+.trionn-title-line .usta-display-title {
+  font-size: clamp(30px, min(4.8vw, 7vh), 68px);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  margin-bottom: 0;
+}
+
+.trionn-line-left {
+  transform: translateX(clamp(-84px, -7vw, -20px));
+}
+
+.trionn-line-right {
+  transform: translateX(clamp(20px, 7vw, 84px));
+}
+
+.trionn-micro-bridge {
+  margin: 2px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.trionn-micro-bridge .mono-eyebrow {
+  margin-bottom: 0;
+  font-size: 10.5px;
+  letter-spacing: 0.22em;
+}
+
+.trionn-sub-compact {
+  display: none;
+}
+
+/* 3. Full-Stage Transparent WebGL 3D Spiral Ribbon Layer (z-index: 6) */
+.spiral-webgl-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.spiral-webgl-stage canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  touch-action: pan-y;
+}

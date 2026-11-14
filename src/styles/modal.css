@@ -1,0 +1,794 @@
+/* ==========================================================================
+   180-DEGREE NEUTRON PULSAR HEMISPHERE — KIRO HOLOGRAPHIC HUD SYSTEM DOSSIER
+   100% GPU-Composited Laser Scanline Unfold, Shutter Title & Telemetry Stagger
+   ========================================================================== */
+
+.project-dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: radial-gradient(
+    circle at 74% 50%,
+    rgba(4, 9, 20, 0.68) 0%,
+    rgba(2, 5, 13, 0.24) 54%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: clamp(66px, 7.6vh, 84px) clamp(24px, 4.5vw, 68px) clamp(52px, 6.5vh, 68px);
+  perspective: 1380px;
+  opacity: 0;
+}
+
+.project-dialog-backdrop.is-closing {
+  pointer-events: none;
+}
+
+/* Bottom-Left Hemisphere Telemetry Beacon */
+.neutron-stage-beacon {
+  position: fixed;
+  left: clamp(24px, 4.5vw, 64px);
+  bottom: clamp(68px, 9vh, 92px);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 15px;
+  border-radius: 6px;
+  background: rgba(5, 12, 26, 0.82);
+  border: 1px solid rgba(103, 232, 249, 0.34);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.15em;
+  color: #bae6fd;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.pulsar-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #67e8f9;
+  box-shadow: 0 0 12px rgba(103, 232, 249, 0.95);
+  animation: pulsarBeat 1.15s ease-in-out infinite;
+  flex-shrink: 0;
+}
+
+@keyframes pulsarBeat {
+  0%,
+  100% {
+    transform: scale(0.86);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scale(1.24);
+    opacity: 1;
+  }
+}
+
+/* Outer 3D Orbit Shell (carries corner brackets + scanbeam + glass frame) */
+.project-dialog-shell {
+  position: relative;
+  width: min(648px, 50.5vw);
+  transform-style: preserve-3d;
+  will-change: transform, opacity;
+  opacity: 0;
+}
+
+/* 4 KIRO Viewfinder L-Corner Brackets */
+.hud-bracket {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  z-index: 14;
+  pointer-events: none;
+  border-style: solid;
+  will-change: transform, opacity;
+}
+
+.hud-bracket.is-tl {
+  top: -5px;
+  left: -5px;
+  border-width: 2px 0 0 2px;
+  border-color: #67e8f9;
+  transform-origin: top left;
+  filter: drop-shadow(0 0 8px rgba(103, 232, 249, 0.75));
+}
+
+.hud-bracket.is-tr {
+  top: -5px;
+  right: -5px;
+  border-width: 2px 2px 0 0;
+  border-color: var(--accent-gold);
+  transform-origin: top right;
+  filter: drop-shadow(0 0 8px rgba(244, 140, 24, 0.75));
+}
+
+.hud-bracket.is-bl {
+  bottom: -5px;
+  left: -5px;
+  border-width: 0 0 2px 2px;
+  border-color: var(--accent-gold);
+  transform-origin: bottom left;
+  filter: drop-shadow(0 0 8px rgba(244, 140, 24, 0.7));
+}
+
+.hud-bracket.is-br {
+  bottom: -5px;
+  right: -5px;
+  border-width: 0 2px 2px 0;
+  border-color: #67e8f9;
+  transform-origin: bottom right;
+  filter: drop-shadow(0 0 8px rgba(103, 232, 249, 0.75));
+}
+
+/* GPU Laser Scanline Unfold Overlay */
+.dossier-scan-track {
+  position: absolute;
+  inset: 0;
+  z-index: 13;
+  border-radius: 12px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.dossier-scan-runner {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.dossier-scan-line {
+  position: absolute;
+  top: 0;
+  left: -4%;
+  right: -4%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    #38bdf8 18%,
+    #ffffff 50%,
+    #f48c18 82%,
+    transparent 100%
+  );
+  box-shadow:
+    0 0 16px rgba(103, 232, 249, 0.95),
+    0 0 30px rgba(244, 140, 24, 0.65);
+}
+
+.dossier-scan-trail {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  height: 68px;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(56, 189, 248, 0.12) 68%,
+    rgba(255, 255, 255, 0.24) 100%
+  );
+}
+
+/* Main Holographic Obsidian Dossier Frame */
+.project-dialog {
+  position: relative;
+  width: 100%;
+  max-height: calc(100dvh - 138px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-radius: 12px;
+  background-color: rgba(5, 9, 19, 0.92);
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(56, 189, 248, 0.13) 0%, transparent 48%),
+    radial-gradient(circle at 94% 100%, rgba(244, 140, 24, 0.09) 0%, transparent 46%),
+    linear-gradient(rgba(125, 211, 252, 0.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(125, 211, 252, 0.028) 1px, transparent 1px),
+    linear-gradient(162deg, rgba(8, 14, 28, 0.94) 0%, rgba(3, 6, 14, 0.97) 100%);
+  background-size: 100% 100%, 100% 100%, 28px 28px, 28px 28px, 100% 100%;
+  backdrop-filter: blur(22px) saturate(135%);
+  -webkit-backdrop-filter: blur(22px) saturate(135%);
+  border: 1px solid rgba(103, 232, 249, 0.25);
+  box-shadow:
+    0 34px 96px rgba(0, 0, 0, 0.88),
+    0 0 46px rgba(56, 189, 248, 0.11),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    inset 0 0 28px rgba(56, 189, 248, 0.04);
+  padding: clamp(18px, 2.2vw, 28px);
+  will-change: clip-path;
+}
+
+.dossier-horizon-beam {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    var(--accent-gold) 0%,
+    #ffffff 36%,
+    #67e8f9 74%,
+    transparent 100%
+  );
+  opacity: 0.9;
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* 1. Top Telemetry Command Bar */
+.dossier-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  will-change: transform, opacity;
+}
+
+.dossier-sector-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.dossier-serial-pill {
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: rgba(244, 140, 24, 0.16);
+  border: 1px solid rgba(244, 140, 24, 0.48);
+  color: #ffd79a;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  flex-shrink: 0;
+}
+
+.dossier-sector-label {
+  color: #9bdcf5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dossier-close-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 34px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: rgba(14, 25, 45, 0.82);
+  border: 1px solid rgba(103, 232, 249, 0.36);
+  color: #f8fafc;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dossier-close-btn:hover:not(:disabled) {
+  background: rgba(56, 189, 248, 0.2);
+  border-color: rgba(165, 243, 252, 0.85);
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.24);
+}
+
+.dossier-close-btn:focus-visible,
+.dossier-cta-btn:focus-visible {
+  outline: 2px solid #67e8f9;
+  outline-offset: 2px;
+}
+
+.dossier-close-btn:disabled {
+  opacity: 0.5;
+}
+
+.dossier-keycap {
+  padding: 1px 5px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  color: rgba(226, 232, 240, 0.78);
+}
+
+.dossier-close-icon {
+  color: #67e8f9;
+  transition: transform 0.38s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.dossier-close-btn:hover .dossier-close-icon {
+  transform: rotate(180deg);
+}
+
+/* 2. Hero Identity Block */
+.dossier-kicker-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.dossier-tag-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 3.5px 10px;
+  border-radius: 4px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  will-change: transform, opacity;
+}
+
+.dossier-domain-tag {
+  background: rgba(56, 189, 248, 0.11);
+  border: 1px solid rgba(103, 232, 249, 0.36);
+  color: #7dd3fc;
+}
+
+.domain-pip {
+  width: 5px;
+  height: 5px;
+  border-radius: 1px;
+  background: #67e8f9;
+  box-shadow: 0 0 8px rgba(103, 232, 249, 0.9);
+}
+
+.dossier-award-tag {
+  background: rgba(244, 140, 24, 0.15);
+  border: 1px solid rgba(244, 140, 24, 0.45);
+  color: #ffd59e;
+}
+
+/* Kinetic Shutter-Wipe Title */
+.dossier-title {
+  font-family: "Oswald", sans-serif;
+  font-size: clamp(28px, 3.3vw, 42px);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: 0.015em;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.dossier-word-wrap {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding: 0.06em 0.04em 0.08em;
+  margin: -0.06em -0.04em -0.08em;
+}
+
+.dossier-word {
+  position: relative;
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.dossier-word-curtain {
+  position: absolute;
+  inset: 0.06em 0.01em;
+  z-index: 3;
+  pointer-events: none;
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: left center;
+  will-change: transform;
+}
+
+.dossier-word-curtain.is-cyan {
+  background: linear-gradient(90deg, #0284c7 0%, #67e8f9 100%);
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.65);
+}
+
+.dossier-word-curtain.is-gold {
+  background: linear-gradient(90deg, #f48c18 0%, #fde68a 100%);
+  box-shadow: 0 0 18px rgba(244, 140, 24, 0.65);
+}
+
+.dossier-role-row {
+  margin-bottom: 12px;
+  will-change: transform, opacity;
+}
+
+.dossier-role-eyebrow,
+.dossier-role-eyebrow.eyebrow-kinetic {
+  opacity: 1;
+  margin-bottom: 0 !important;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: #fdba74;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dossier-role-eyebrow .eyebrow-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+  box-shadow: 0 0 8px rgba(244, 140, 24, 0.85);
+  flex-shrink: 0;
+}
+
+.dossier-description {
+  font-size: 14.5px;
+  line-height: 1.62;
+  color: #e6eef8;
+  will-change: transform, opacity;
+}
+
+/* 3. Impact Telemetry Readout Module */
+.dossier-impact-card {
+  position: relative;
+  margin: 16px 0;
+  padding: 12px 16px 13px 18px;
+  border-radius: 8px;
+  background: linear-gradient(
+    95deg,
+    rgba(56, 189, 248, 0.13) 0%,
+    rgba(244, 140, 24, 0.07) 68%,
+    rgba(9, 16, 32, 0.55) 100%
+  );
+  border: 1px solid rgba(103, 232, 249, 0.28);
+  overflow: hidden;
+  will-change: transform, opacity, clip-path;
+}
+
+.impact-accent-bar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, #67e8f9 0%, var(--accent-gold) 100%);
+  box-shadow: 0 0 12px rgba(103, 232, 249, 0.8);
+  will-change: transform;
+}
+
+.impact-kicker {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 5px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #7dd3fc;
+}
+
+.impact-ticks {
+  margin-left: auto;
+  color: var(--accent-gold);
+  opacity: 0.85;
+  letter-spacing: 0.1em;
+}
+
+.impact-value {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #ffffff;
+}
+
+/* Section Micro-Headers */
+.dossier-section-head {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 10px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(186, 230, 253, 0.78);
+  will-change: transform, opacity;
+}
+
+.dossier-section-head svg {
+  color: var(--accent-gold);
+  flex-shrink: 0;
+}
+
+.section-head-rule {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(103, 232, 249, 0.26) 0%,
+    rgba(255, 255, 255, 0.04) 100%
+  );
+}
+
+/* 4. System Architecture Specifications */
+.dossier-specs-block {
+  margin: 16px 0;
+}
+
+.dossier-specs-list {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dossier-specs-rail {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  bottom: 12px;
+  width: 1px;
+  background: linear-gradient(
+    180deg,
+    rgba(103, 232, 249, 0.45) 0%,
+    rgba(244, 140, 24, 0.35) 75%,
+    transparent 100%
+  );
+  will-change: transform;
+}
+
+.dossier-spec-row {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 4px 8px 4px 0;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+  will-change: transform, opacity;
+}
+
+.dossier-spec-row:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.spec-index {
+  position: relative;
+  z-index: 1;
+  width: 25px;
+  height: 21px;
+  margin-top: 1px;
+  border-radius: 4px;
+  background: #071020;
+  border: 1px solid rgba(103, 232, 249, 0.36);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  font-weight: 600;
+  color: #67e8f9;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dossier-spec-row:hover .spec-index {
+  border-color: rgba(244, 140, 24, 0.72);
+  color: #ffd59e;
+  box-shadow: 0 0 10px rgba(244, 140, 24, 0.32);
+}
+
+.spec-text {
+  font-size: 13.8px;
+  line-height: 1.56;
+  color: #d5e0f0;
+}
+
+/* 5. Core Stack Matrix */
+.dossier-stack-section {
+  margin-top: 16px;
+}
+
+.dossier-stack-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.dossier-tech-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4.5px 10px;
+  border-radius: 5px;
+  background: rgba(14, 24, 44, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  color: #e4eefb;
+  white-space: nowrap;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  will-change: transform, opacity;
+}
+
+.dossier-tech-chip:hover {
+  border-color: rgba(103, 232, 249, 0.55);
+  background: rgba(22, 40, 72, 0.86);
+}
+
+.chip-slash {
+  color: var(--accent-gold);
+  font-weight: 700;
+  opacity: 0.9;
+}
+
+/* 6. Bottom Launch & Telemetry Stamp Bar */
+.dossier-action-bar {
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(148, 163, 184, 0.15);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  will-change: transform, opacity;
+}
+
+.dossier-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 40px;
+  padding: 10px 18px;
+  border-radius: 7px;
+  background: linear-gradient(135deg, #ffffff 0%, #e2f2ff 100%);
+  color: #030712;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow:
+    0 8px 24px rgba(56, 189, 248, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  transition:
+    background 0.22s ease,
+    box-shadow 0.22s ease,
+    transform 0.22s ease;
+}
+
+.dossier-cta-btn:hover {
+  background: linear-gradient(135deg, #fff7e8 0%, #ffdca8 100%);
+  box-shadow:
+    0 10px 28px rgba(244, 140, 24, 0.36),
+    inset 0 1px 0 #ffffff;
+  transform: translateY(-1px);
+}
+
+.dossier-cta-arrow {
+  flex-shrink: 0;
+  transition: transform 0.24s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.dossier-cta-btn:hover .dossier-cta-arrow {
+  transform: translate(2.5px, -2.5px);
+}
+
+.dossier-telemetry-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  margin-left: auto;
+}
+
+.stamp-id {
+  color: rgba(148, 163, 184, 0.66);
+}
+
+.stamp-lock {
+  color: #78f0b4;
+  font-weight: 600;
+}
+
+/* Responsive Mobile & Tablet Layout */
+@media (max-width: 900px) {
+  .project-dialog-backdrop {
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 12px 14px 58px;
+    background: radial-gradient(
+      circle at 50% 72%,
+      rgba(4, 9, 20, 0.76) 0%,
+      rgba(2, 5, 12, 0.22) 64%,
+      rgba(0, 0, 0, 0) 100%
+    );
+  }
+
+  .neutron-stage-beacon {
+    display: none;
+  }
+
+  .project-dialog-shell {
+    width: 100%;
+  }
+
+  .project-dialog {
+    max-height: 62dvh;
+    padding: 16px 15px;
+    border-radius: 10px;
+  }
+
+  .dossier-close-btn {
+    min-height: 44px;
+    padding: 8px 14px;
+  }
+
+  .dossier-cta-btn {
+    min-height: 44px;
+  }
+
+  .dossier-keycap,
+  .stamp-id {
+    display: none;
+  }
+
+  .dossier-sector-label {
+    font-size: 9.8px;
+  }
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .pulsar-live-dot {
+    animation: none;
+  }
+
+  .dossier-scan-track,
+  .dossier-word-curtain {
+    display: none !important;
+  }
+
+  .project-dialog,
+  .hud-bracket,
+  .dossier-horizon-beam,
+  .dossier-topbar,
+  .dossier-tag-item,
+  .dossier-word,
+  .dossier-role-row,
+  .dossier-description,
+  .dossier-impact-card,
+  .impact-accent-bar,
+  .dossier-section-head,
+  .dossier-specs-rail,
+  .dossier-spec-row,
+  .dossier-tech-chip,
+  .dossier-action-bar {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+}

@@ -1,0 +1,464 @@
+/* ==========================================================================
+   SCENE 00 (#home) — 2-CORNER DIAGONAL PCB CIRCUIT AVATAR SCREEN (HERO SCALE)
+   Desktop: Commanding 2-Corner Chamfered PCB Screen
+   Mobile (< 768px): Compact Circular 2-Arc Orbital PCB Medallion in Top 1/2
+   ========================================================================== */
+
+.hero-section {
+  justify-content: center;
+  padding-top: clamp(52px, 6vh, 70px);
+  padding-bottom: clamp(42px, 6vh, 72px);
+}
+
+.hero-layout-shell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(16px, 2.2vh, 26px);
+}
+
+.hero-copy-zone {
+  max-width: min(100%, 1080px);
+}
+
+.hero-section .mono-eyebrow {
+  margin-bottom: clamp(6px, 0.85vh, 11px);
+}
+
+.hero-section .usta-display-title {
+  font-size: clamp(36px, min(5.4vw, 7.8vh), 84px);
+  white-space: nowrap;
+  margin-bottom: clamp(10px, 1.4vh, 18px);
+}
+
+:lang(vi) .hero-section .usta-display-title {
+  font-size: clamp(28px, min(4.2vw, 6.4vh), 60px);
+}
+
+.hero-section .hero-sub {
+  font-size: clamp(14px, min(1.38vw, 2.02vh), 19.5px);
+  line-height: 1.5;
+}
+
+.hero-section .hero-cta-row {
+  margin-top: clamp(10px, 1.55vh, 18px);
+}
+
+/* Commanding Hero-Scale 3D Stage (Desktop) */
+.starship-pod-stage {
+  position: relative;
+  width: clamp(390px, min(41vw, 56vh), 568px);
+  height: clamp(256px, 35.2vh, 398px);
+  perspective: 1350px;
+  z-index: 4;
+}
+
+.starship-pod-lift {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  will-change: transform, opacity;
+  filter: drop-shadow(0 22px 42px rgba(0, 0, 0, 0.86));
+}
+
+.starship-thruster-plume {
+  position: absolute;
+  left: 20%;
+  right: 20%;
+  bottom: -30px;
+  height: 52px;
+  pointer-events: none;
+  opacity: 0;
+  transform-origin: center top;
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    rgba(255, 234, 188, 0.94) 0%,
+    rgba(244, 140, 24, 0.64) 38%,
+    rgba(86, 180, 255, 0.38) 68%,
+    transparent 100%
+  );
+  filter: blur(6px);
+}
+
+.starship-pod-rotor {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.starship-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.starship-face.is-front {
+  transform: translateZ(2px);
+}
+
+.starship-face.is-back {
+  transform: rotateY(180deg) translateZ(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 2-Corner Diagonal Disconnected PCB Circuitry */
+.starship-pcb-svg {
+  position: absolute;
+  inset: -4px;
+  width: calc(100% + 8px);
+  height: calc(100% + 8px);
+  pointer-events: none;
+  z-index: 4;
+  overflow: visible;
+  filter: drop-shadow(0 0 9px rgba(86, 180, 255, 0.54));
+}
+
+.starship-pcb-svg.is-orbital {
+  display: none;
+}
+
+.pcb-trace-main { fill: none; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+.pcb-trace-outer { fill: none; stroke: #56b4ff; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.pcb-trace-inner { fill: none; stroke: rgba(244, 140, 24, 0.92); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.pcb-trace-float { fill: none; stroke: #6cc2ff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.pcb-trace-float.is-gold { stroke: #f48c18; }
+.pcb-trace-jumper { fill: none; stroke: #ffffff; stroke-width: 1.4; stroke-linecap: round; opacity: 0.9; }
+.pcb-ic-pin { stroke: #78c6ff; stroke-width: 1.6; stroke-linecap: round; }
+.pcb-ic-pin.is-gold { stroke: #ffad42; }
+
+.pcb-via { fill: #050c1c; stroke-width: 1.9; }
+.pcb-via.is-cyan { stroke: #64beff; }
+.pcb-via.is-gold { stroke: #f48c18; fill: #ffd591; }
+
+/* Full-Bleed Screen: Chamfered ONLY at Top-Left & Bottom-Right on Desktop */
+.starship-screen-viewport {
+  position: absolute;
+  inset: 10px 11px;
+  z-index: 2;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 45%, #0c1d3a 0%, #040915 100%);
+  clip-path: polygon(
+    24px 0%,
+    calc(100% - 4px) 0%,
+    100% 4px,
+    100% calc(100% - 24px),
+    calc(100% - 24px) 100%,
+    4px 100%,
+    0% calc(100% - 4px),
+    0% 24px
+  );
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+}
+
+/* Standby Radar (Shown while spinning 3 revolutions) */
+.starship-standby-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(40, 118, 214, 0.28), rgba(4, 8, 18, 0.96) 74%),
+    repeating-linear-gradient(0deg, rgba(86, 180, 255, 0.08) 0 1px, transparent 1px 14px),
+    repeating-linear-gradient(90deg, rgba(86, 180, 255, 0.08) 0 1px, transparent 1px 14px);
+}
+
+.standby-radar-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1.3px dashed rgba(86, 180, 255, 0.65);
+}
+.standby-radar-ring.is-outer { width: 120px; height: 120px; }
+.standby-radar-ring.is-inner { width: 68px; height: 68px; border-style: solid; border-color: rgba(244, 140, 24, 0.84); }
+
+.standby-crosshair {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #f48c18;
+  box-shadow: 0 0 16px rgba(244, 140, 24, 0.95);
+}
+
+.standby-text {
+  margin-top: 74px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  color: #b4dcff;
+}
+
+/* Portrait Layer */
+.starship-photo-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  will-change: transform, clip-path, opacity;
+}
+
+.starship-avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 48% 65%;
+  transform: scale(1.08);
+  transform-origin: 45% 62%;
+  display: block;
+  filter: contrast(1.06) saturate(1.08);
+}
+
+.starship-holo-tint {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    135deg,
+    rgba(4, 10, 22, 0.56) 0%,
+    transparent 28%,
+    transparent 72%,
+    rgba(4, 10, 22, 0.72) 100%
+  );
+}
+
+/* HUD Tags Anchored ONLY to Top-Left & Bottom-Right PCB Corners (Desktop) */
+.starship-hud-bar {
+  position: absolute;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 9.5px;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.starship-top-bar {
+  top: 10px;
+  left: 16px;
+}
+
+.starship-bot-bar {
+  bottom: 10px;
+  right: 16px;
+}
+
+.starship-live-code {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 3px;
+  background: rgba(5, 12, 26, 0.68);
+  backdrop-filter: blur(6px);
+  color: #e4f3ff;
+  font-weight: 600;
+}
+
+.starship-led {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #38ef7d;
+  box-shadow: 0 0 8px rgba(56, 239, 125, 0.95);
+  flex-shrink: 0;
+}
+
+.starship-pilot-id {
+  padding: 4px 8px;
+  border-radius: 3px;
+  background: rgba(5, 12, 26, 0.68);
+  backdrop-filter: blur(6px);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.starship-lock-pill {
+  padding: 4px 7px;
+  border-radius: 3px;
+  background: rgba(10, 18, 36, 0.86);
+  border: 1px solid rgba(244, 140, 24, 0.75);
+  color: #ffd89a;
+  font-size: 8.5px;
+  font-weight: 700;
+}
+
+/* Laser Ignition Scanbeams & Flash */
+.starship-scan-beam {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 3px;
+  z-index: 5;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(90deg, transparent 0%, #56b4ff 20%, #ffffff 50%, #f48c18 80%, transparent 100%);
+  box-shadow: 0 0 16px #56b4ff, 0 0 26px rgba(244, 140, 24, 0.9);
+}
+
+.starship-ignition-flash {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.85) 0%, rgba(86, 180, 255, 0.45) 55%, transparent 100%);
+}
+
+/* Subtle Scanlines & Specular Glare */
+.starship-glass-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.starship-scanlines {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0) 0px,
+    rgba(255, 255, 255, 0) 3px,
+    rgba(10, 24, 48, 0.13) 4px
+  );
+}
+
+.starship-glare {
+  position: absolute;
+  inset: -20% -40%;
+  background: linear-gradient(
+    118deg,
+    transparent 41%,
+    rgba(255, 255, 255, 0.1) 48%,
+    rgba(86, 180, 255, 0.08) 52%,
+    transparent 59%
+  );
+  transition: transform 0.45s ease;
+}
+
+.starship-pod-lift:hover .starship-glare {
+  transform: translateX(15%);
+}
+
+/* 3D Back Face: Diagonal PCB Reactor Core Armor */
+.pcb-back-armor { fill: rgba(6, 12, 26, 0.95); }
+.reactor-ring-outer { fill: rgba(64, 137, 221, 0.1); stroke: #56b4ff; stroke-width: 1.7; stroke-dasharray: 9 6; }
+.reactor-ring-inner { fill: rgba(244, 140, 24, 0.16); stroke: #f48c18; stroke-width: 1.9; }
+.reactor-diamond { fill: rgba(255, 226, 173, 0.24); stroke: #ffffff; stroke-width: 1.5; }
+.reactor-traces { fill: none; stroke: rgba(86, 180, 255, 0.58); stroke-width: 1.4; }
+
+.starship-back-tag {
+  position: relative;
+  z-index: 5;
+  margin-top: 162px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 9.5px;
+  letter-spacing: 0.16em;
+  color: #ffd79a;
+}
+
+/* ==========================================================================
+   MOBILE (< 768px): COMPACT CIRCULAR PCB AVATAR IN TOP 1/2 HEIGHT
+   ========================================================================== */
+@media (max-width: 767px) {
+  .hero-section {
+    justify-content: stretch;
+    padding-top: 58px;
+    padding-bottom: 24px;
+  }
+
+  .hero-stage-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-layout-shell {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-rows: 40% 60%;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .hero-starship-zone {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Compact 1:1 Circular Starship PCB Medallion */
+  .starship-pod-stage {
+    width: clamp(148px, 39vw, 170px);
+    height: clamp(148px, 39vw, 170px);
+    aspect-ratio: 1 / 1;
+  }
+
+  .starship-pcb-svg.is-rect {
+    display: none;
+  }
+
+  .starship-pcb-svg.is-orbital {
+    display: block;
+    inset: -5px;
+    width: calc(100% + 10px);
+    height: calc(100% + 10px);
+  }
+
+  .starship-screen-viewport {
+    inset: 12px;
+    border-radius: 50%;
+    clip-path: circle(50% at 50% 50%);
+    box-shadow:
+      0 0 0 1px rgba(86, 180, 255, 0.24),
+      0 14px 30px rgba(0, 0, 0, 0.76);
+  }
+
+  .starship-avatar-img {
+    object-position: 42% 86%;
+    transform: scale(1.26) translateY(-6%);
+    transform-origin: 40% 60%;
+  }
+
+  .starship-holo-tint {
+    background: radial-gradient(circle at 50% 50%, transparent 58%, rgba(4, 10, 24, 0.56) 100%);
+  }
+
+  .starship-hud-bar,
+  .standby-text,
+  .starship-back-tag { display: none; }
+  .standby-radar-ring.is-outer { width: 78px; height: 78px; }
+  .standby-radar-ring.is-inner { width: 44px; height: 44px; }
+
+  .hero-copy-zone { width: 100%; max-width: 100%; align-self: start; }
+  .hero-section .mono-eyebrow { font-size: 10.2px; margin-bottom: 6px; }
+  .hero-section .usta-display-title { font-size: clamp(24px, 8.5vw, 36px); white-space: nowrap; margin-bottom: 8px; }
+  :lang(vi) .hero-section .usta-display-title { font-size: clamp(20px, 5.65vw, 26px); }
+  .hero-section .hero-sub { font-size: clamp(13px, 1.82dvh, 14.5px); line-height: 1.48; }
+  .hero-section .hero-cta-row { margin-top: 14px; gap: 9px; }
+  .hero-section .usta-btn-primary,
+  .hero-section .usta-btn-ghost { padding: 10px 16px; font-size: 12.5px; }
+}
