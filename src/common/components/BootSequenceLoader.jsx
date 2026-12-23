@@ -91,7 +91,7 @@ export default function BootSequenceLoader({
   const isDone = pct >= 100;
 
   return (
-    <div ref={rootRef} className="kiro-boot-loader">
+    <div ref={rootRef} className="kiro-boot-loader portfolio-preloader">
       {/* 7 Alternating Shutter Bars */}
       <div className="boot-shutters" aria-hidden="true">
         {Array.from({ length: 7 }).map((_, i) => (

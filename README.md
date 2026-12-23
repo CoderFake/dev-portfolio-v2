@@ -118,7 +118,7 @@ dev-portfolio-v2/
 
 ## 🏷️ Logo dùng chung với Portfolio V4
 
-Mọi logo thương hiệu trong template mang class `portfolio-logo`, là icon ảnh `<img>`/`<svg>` (không gắn vào chữ tên/wordmark). Template không cần viết thêm code: khi chạy trong Portfolio V4, host tự chèn `/template-runtime/portfolio-logo.js` vào trang và điều khiển mọi `.portfolio-logo`. Lần đầu khách vào, logo lắc lư kèm bong bóng "click me !!!" phía trên, bấm vào sẽ mở video giới thiệu trong modal của host. Khi chạy standalone (Vercel), class này không có tác dụng. Khi thêm hoặc đổi logo, giữ nguyên class này.
+Mọi logo thương hiệu trong template mang class `portfolio-logo`, là icon ảnh `<img>`/`<svg>` (không gắn vào chữ tên/wordmark). Template không cần viết thêm code: khi chạy trong Portfolio V4, host tự chèn `/template-runtime/portfolio-logo.js` vào trang và điều khiển mọi `.portfolio-logo`. Khi có video giới thiệu, bấm logo luôn mở video trong modal của host; với khách chưa xem, sau khi trang tải xong logo còn lắc lư kèm bong bóng "click me !!!" phía trên. Icon nên là ảnh raster (mặc định `logo-cf.webp`), vì Safari/iOS làm nhoè filter của SVG ở cỡ icon. Màn loading (preloader) của template mang class `portfolio-preloader`; host chờ nó ẩn hẳn rồi mới hiện bong bóng. Khi chạy standalone (Vercel), class này không có tác dụng. Khi thêm hoặc đổi logo, giữ nguyên class này.
 
 ## ⚠️ Giấy phép sử dụng ([`LICENSE`](./LICENSE) — `CC-BY-NC-4.0`)
 

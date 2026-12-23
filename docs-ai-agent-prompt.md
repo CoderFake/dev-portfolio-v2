@@ -97,4 +97,4 @@ Khi ChatGPT, Claude, Cursor hoặc Antigravity tự động chỉnh sửa dự �
 4. **Không sửa code giao diện khi chỉ thay nội dung**:
    - Mọi văn bản hiển thị đều đọc từ `src/locales/vi.json` và `src/locales/en.json`. Đảm bảo JSON hợp lệ 100% (không dư dấu phẩy cuối mảng/object, escape dấu ngoặc kép đúng chuẩn).
 5. **Giới hạn độ dài file**: Nếu có viết thêm tiện ích mở rộng, đảm bảo mọi file mã nguồn trong dự án luôn nhỏ hơn `500` dòng.
-6. **Giữ class `portfolio-logo` trên logo thương hiệu**: Icon logo (ảnh `<img>`/`<svg>`) trong thanh điều hướng mang class `portfolio-logo` (quy ước logo dùng chung với Portfolio V4, host dùng nó để mời khách mở video giới thiệu). Không xóa class này khi thay hoặc tạo logo mới.
+6. **Giữ class `portfolio-logo` trên logo thương hiệu**: Icon logo (ảnh `<img>`/`<svg>`) trong thanh điều hướng mang class `portfolio-logo` (quy ước logo dùng chung với Portfolio V4, host dùng nó để mời khách mở video giới thiệu). Không xóa class này khi thay hoặc tạo logo mới. Icon dùng ảnh raster (WebP/PNG), không dùng SVG có filter vì Safari/iOS làm nhoè. Màn loading giữ class `portfolio-preloader`; không xóa khi sửa preloader.

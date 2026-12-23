@@ -58,7 +58,7 @@ export default function SiteHeader({ loaded, onNavigate }) {
           data-cursor="140"
           onClick={(e) => handleLinkClick(e, homeHash)}
         >
-          <img src={meta.favicon} alt="" width="30" height="30" className="brand-mark portfolio-logo" draggable={false} />
+          <img src={meta.logoSrc} alt="" width="30" height="30" className="brand-mark portfolio-logo" draggable={false} />
           <RollingText text={meta.wordmark} className="brand-solid" />
           {meta.wordmarkAccent && (
             <span className="brand-dot">{meta.wordmarkAccent}</span>
