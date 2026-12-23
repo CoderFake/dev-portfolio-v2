@@ -167,6 +167,14 @@ button {
   align-items: baseline;
 }
 
+.brand-mark {
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+  align-self: center;
+  border-radius: 8px;
+}
+
 .brand-dot {
   color: var(--accent-gold);
   margin-left: 2px;

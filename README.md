@@ -116,6 +116,10 @@ dev-portfolio-v2/
 
 ---
 
+## 🏷️ Logo dùng chung với Portfolio V4
+
+Mọi logo thương hiệu trong template mang class `portfolio-logo`, là icon ảnh `<img>`/`<svg>` (không gắn vào chữ tên/wordmark). Template không cần viết thêm code: khi chạy trong Portfolio V4, host tự chèn `/template-runtime/portfolio-logo.js` vào trang và điều khiển mọi `.portfolio-logo`. Lần đầu khách vào, logo lắc lư kèm bong bóng "click me !!!" phía trên, bấm vào sẽ mở video giới thiệu trong modal của host. Khi chạy standalone (Vercel), class này không có tác dụng. Khi thêm hoặc đổi logo, giữ nguyên class này.
+
 ## ⚠️ Giấy phép sử dụng ([`LICENSE`](./LICENSE) — `CC-BY-NC-4.0`)
 
 Dự án sử dụng giấy phép chuẩn GitHub / SPDX **[Creative Commons Attribution-NonCommercial 4.0 International (`CC-BY-NC-4.0`)](./LICENSE)** — **Chỉ cho phép sử dụng Cá nhân & Phi thương mại**:

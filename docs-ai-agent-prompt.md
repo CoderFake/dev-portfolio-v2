@@ -89,7 +89,7 @@ public/images/user.png
 
 ## 3. Lưu ý Kỹ thuật dành riêng cho AI Agent (Guardrails)
 
-Khi ChatGPT, Claude, Cursor hoặc Antigravity tự động chỉnh sửa dự án này, Agent bắt buộc tuân thủ 5 nguyên tắc sau:
+Khi ChatGPT, Claude, Cursor hoặc Antigravity tự động chỉnh sửa dự án này, Agent bắt buộc tuân thủ 6 nguyên tắc sau:
 1. **Bản quyền Phi thương mại (`CC-BY-NC-4.0`)**: Chỉ hỗ trợ người dùng cá nhân hóa làm Portfolio cá nhân; giữ nguyên file [`LICENSE`](./LICENSE), không đóng gói thương mại hoặc bán lại.
 2. **Không xóa `public/wasm/portfolio_compute_core.wasm`**: Đây là nhân tính toán Rust + WebAssembly đã biên dịch sẵn cho 30,000 hạt GPU, Sao Neutron, Ribbon 3D và hiệu ứng chữ Manifesto 3D Lens Zoom-Out. Không cần cài Rust trên máy chủ Vercel khi build.
 3. **Giữ nguyên thuộc tính `data-scene-index` và `id` của 7 phân cảnh**:
@@ -97,3 +97,4 @@ Khi ChatGPT, Claude, Cursor hoặc Antigravity tự động chỉnh sửa dự �
 4. **Không sửa code giao diện khi chỉ thay nội dung**:
    - Mọi văn bản hiển thị đều đọc từ `src/locales/vi.json` và `src/locales/en.json`. Đảm bảo JSON hợp lệ 100% (không dư dấu phẩy cuối mảng/object, escape dấu ngoặc kép đúng chuẩn).
 5. **Giới hạn độ dài file**: Nếu có viết thêm tiện ích mở rộng, đảm bảo mọi file mã nguồn trong dự án luôn nhỏ hơn `500` dòng.
+6. **Giữ class `portfolio-logo` trên logo thương hiệu**: Icon logo (ảnh `<img>`/`<svg>`) trong thanh điều hướng mang class `portfolio-logo` (quy ước logo dùng chung với Portfolio V4, host dùng nó để mời khách mở video giới thiệu). Không xóa class này khi thay hoặc tạo logo mới.
